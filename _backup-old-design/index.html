@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ліга змін</title>
+    <meta name="description" content="Громадська організація Ліга змін працює над розвитком молоді задля формування свідомого і демократичного суспільства">
+    <link rel="alternate" hreflang="uk" href="index.html">
+    <link rel="alternate" hreflang="en" href="index-en.html">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/pw/AP1GczNCdzN_euF83_qtjtAJOZNARAUXX42v7X5Gqz4SiIEoUgbuVplvFQFgFrdgwkxq_Znu3UDrIu0VLB67nTY5yXyAqYDY-0KBte6apLDtparzuPpZH6V1kdNRAaFWfNzyKeVAVpxJfs9OzItIrSFgtknL=w624-h652-s-no-gm?authuser=1">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Welcome Popup -->
+    <div id="welcomePopup" class="welcome-popup hidden">
+        <div class="popup-content">
+            <button class="popup-close" aria-label="Закрити">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="popup-message">
+                <lottie-player src="https://lottie.host/4f7ad6f0-c2d2-4c47-9b63-3b5d8f8c2e1a/VsBT6UiYUF.json" background="transparent" speed="1" style="width: 50px; height: 50px; display: inline-block; vertical-align: middle; margin-right: 10px;" loop autoplay></lottie-player>
+                Вітаємо на сайті Ліги змін! Дякуємо, що відвідали нас.
+            </div>
+        </div>
+    </div>
+
+    <!-- Support Thank You Popup -->
+    <div id="thankYouPopup" class="thank-you-popup hidden">
+        <div class="thank-you-content">
+            <span class="thank-you-emoji">💚</span>
+            <p class="thank-you-message">Дякуємо за підтримку!</p>
+        </div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-spinner">
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+        </div>
+        <p class="loading-text">Завантаження...</p>
+    </div>
+
+    <!-- Language Switch -->
+    <div class="language-switch">
+        <a class="lang-btn active" href="index.html" hreflang="uk" aria-current="page">УКР</a>
+        <a class="lang-btn" href="index-en.html" hreflang="en">ENG</a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <img src="https://lh3.googleusercontent.com/pw/AP1GczNG9JJAtjeioZ8vLbUIWo9zo6OaYbaUqy2ZLL0UcCcOUyak7zHyXCZoG4Ji5xS2P8ZuiIETEBWF2V1VC7CipghxVIrPvO133kp0J-Mz0gGQB_Hg9kLZquQnNN5bOo9VnvApxtLEyRpZNDfEGeSOge8_=w1560-h359-s-no-gm?authuser=1"
+                         alt="Ліга змін"
+                         class="logo-navbar">
+                </div>
+
+
+
+                <div class="nav-links">
+                    <a href="#about" class="nav-link">Про нас</a>
+                    <a href="news.html" class="nav-link" data-key="news">Новини</a>
+                    <a href="#results" class="nav-link">Результати</a>
+                    <a href="#projects" class="nav-link">Проєкти</a>
+                    <a href="#reports" class="nav-link">Звітність</a>
+                    <a href="#media" class="nav-link">Медіа</a>
+                    <a href="#team" class="nav-link">Команда</a>
+                    <a href="#partners" class="nav-link">Партнери</a>
+                    <a href="#support" class="nav-link">Підтримка</a>
+                    <a href="#contact" class="nav-link">Контакти</a>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Відкрити меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Moving Elements -->
+    <section class="hero parallax-hero">
+        <div class="parallax-layer parallax-back"></div>
+        <div class="parallax-layer parallax-mid"></div>
+        <div class="parallax-layer parallax-front"></div>
+
+        <!-- Floating Elements -->
+        <div class="hero-floating-elements">
+            <div class="floating-circle floating-circle--1"></div>
+            <div class="floating-circle floating-circle--2"></div>
+            <div class="floating-circle floating-circle--3"></div>
+            <div class="floating-logo">
+                <div class="moving-logo">Ліга змін</div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Ліга змін</h1>
+                <p class="hero-subtitle">Громадська організація, заснована в 2020 році групою ініціативної молоді</p>
+                <p class="hero-description">Ми працюємо над розвитком спільнот громадян та підвищенням рівня їхньої участі в суспільно-політичному житті громад Сумської області</p>
+                <div class="hero-actions">
+                    <a href="#support" class="btn btn--primary btn--lg btn--pulse">Долучитися</a>
+                    <a href="#projects" class="btn btn--outline btn--lg">Наші проєкти</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section - Always Visible -->
+    <section class="mission static-mission" id="mission">
+        <div class="container">
+            <div class="mission-content animated-mission">
+                <!-- Іконку тимчасово забираємо, щоб не було помилки Lottie -->
+                <!--
+                <div class="mission-icon">
+                  <lottie-player
+                    src="https://lottie.host/8b2c4d5a-9f1b-4e6c-8a3d-2c5b8e7f9a1c/BkXt7YjFsG.json"
+                    background="transparent"
+                    speed="1"
+                    style="width: 80px; height: 80px;"
+                    loop
+                    autoplay>
+                  </lottie-player>
+                </div>
+                -->
+                <h2 class="mission-title">Місія</h2>
+                <p class="mission-text">Формуємо свідоме та відповідальне суспільство через реалізацію потенціалу молоді</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Values Section with Purple Hover and Centered Emojis -->
+    <section class="values" id="about">
+        <div class="container">
+            <h2 class="section-title">Наші цінності</h2>
+                <div class="values-grid">
+                <div class="value-card glassmorphism ripple-card">
+                    <div class="value-icon">
+                        <span class="emoji value-emoji">🛡️</span>
+                    </div>
+                    <h3 class="value-title">Безпека</h3>
+                    <p class="value-description">Середовище, у якому почуваєшся захищено, щоб наважуватися діяти, помилятися і зростати без страху осуду та фізичних наслідків.</p>
+                </div>
+                <div class="value-card glassmorphism ripple-card">
+                    <div class="value-icon">
+                        <span class="emoji value-emoji">💎</span>
+                    </div>
+                    <h3 class="value-title">Визнання</h3>
+                    <p class="value-description">Віра в те, що кожна людина має цінність і заслуговує бути визнаною, адже усвідомлення власної значущості — це те, що запалює бажання діяти і змінювати світ навколо.</p>
+                </div>
+                <div class="value-card glassmorphism ripple-card">
+                    <div class="value-icon">
+                        <span class="emoji value-emoji">🕊️</span>
+                    </div>
+                    <h3 class="value-title">Свобода</h3>
+                    <p class="value-description">Не просто право вибору, а найважливіша умова справжньої відповідальності: лише той, хто вільний у своїх рішеннях, здатний по-справжньому відповідати за їхні наслідки.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section with Tilt Effect and Centered Emojis -->
+    <section class="results" id="results">
+        <div class="results-bg">
+            <div class="particles-container"></div>
+            <div class="container">
+                <h2 class="section-title section-title--light">Наші результати</h2>
+                <p class="section-subtitle section-subtitle--light">П'ять років роботи заради змін</p>
+                <div class="results-grid">
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">🚀</span>
+                        </div>
+                        <div class="result-number" data-target="25">0</div>
+                        <div class="result-label">проєктів</div>
+                        <div class="result-description">Ініціативи, що змінюють громади, посилюють молодь і сприяють відбудові</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">📅</span>
+                        </div>
+                        <div class="result-number" data-target="56">0</div>
+                        <div class="result-label">подій</div>
+                        <div class="result-description">Тренінги, форуми, воркшопи, дискусії та зустрічі</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">👥</span>
+                        </div>
+                        <div class="result-number" data-target="700">0</div>
+                        <div class="result-label">учасників</div>
+                        <div class="result-description">Молодь, активісти, підприємці, представники влади та експерти</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">🤝</span>
+                        </div>
+                        <div class="result-number" data-target="11">0</div>
+                        <div class="result-label">партнерств</div>
+                        <div class="result-description">Громадські організації, бізнес, міжнародні інституції, влада</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">⭐</span>
+                        </div>
+                        <div class="result-number" data-target="8">0</div>
+                        <div class="result-label">членів команди</div>
+                        <div class="result-description">Команда, яка щодня працює над розвитком організації</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">🙌</span>
+                        </div>
+                        <div class="result-number" data-target="6">0</div>
+                        <div class="result-label">волонтерів</div>
+                        <div class="result-description">Люди, які інвестують свій час і енергію в зміни</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">🏢</span>
+                        </div>
+                        <div class="result-number" data-target="4">0</div>
+                        <div class="result-label">представництва</div>
+                        <div class="result-description">Наша присутність у різних організаціях та ініціативах</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">🎂</span>
+                        </div>
+                        <div class="result-number" data-target="5">0</div>
+                        <div class="result-label">років роботи</div>
+                        <div class="result-description">Досвід у реалізації ініціатив, що приносять користь громадам</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section with Instant Purple Border Hover -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Ключові проєкти</h2>
+            <div class="projects-grid">
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🛠️</span>
+                    </div>
+                    <div class="project-year">2023</div>
+                    <h3 class="project-title">Робота з молоддю під час війни</h3>
+                    <p class="project-description">У 2023 році ми зібрали активну молодь, експертів і представників громад на Форумі, щоб разом знайти відповіді на головні виклики.</p>
+                    <div class="project-result">Створено гайдбук «Робота з молоддю в умовах війни»</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🏛️</span>
+                    </div>
+                    <div class="project-year">2023</div>
+                    <h3 class="project-title">Державотворець</h3>
+                    <p class="project-description">У листопаді 2023 року провела інтенсив для молоді, яка хоче розуміти, як працює держава, бізнес і громадський сектор.</p>
+                    <div class="project-result">Підтримка від Управління молоді та спорту Сумської ОДА</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🏗️</span>
+                    </div>
+                    <div class="project-year">2024</div>
+                    <h3 class="project-title">Відновлення не на часі</h3>
+                    <p class="project-description">Тренінговий курс про роль молоді у відбудові країни в межах програми «Молодіжний план відновлення Сумщини».</p>
+                    <div class="project-result">П'ять реальних пропозицій для розвитку Сумщини</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🎲</span>
+                    </div>
+                    <div class="project-year">2024</div>
+                    <h3 class="project-title">Крок до влади</h3>
+                    <p class="project-description">Програма залучення молоді до процесів ухвалення рішень за підтримки Українсько-данського молодіжного дому.</p>
+                    <div class="project-result">Понад 70 учасників отримали реальні навички</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">📋</span>
+                    </div>
+                    <div class="project-year">2024</div>
+                    <h3 class="project-title">Молодіжний план відновлення Сумщини</h3>
+                    <p class="project-description">Молодь отримала інструменти для аналізу, планування й адвокації змін у своїх громадах.</p>
+                    <div class="project-result">Проєкт реалізується за підтримки EU4Youth</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🌆</span>
+                    </div>
+                    <div class="project-year">2024-2027</div>
+                    <h3 class="project-title">Суми – громада для молоді</h3>
+                    <p class="project-description">Зібрали 825 анкет від молоді та розробили програму «Суми – громада для молоді».</p>
+                    <div class="project-result">За результатами адвокаційної кампанії програма була затверджена</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🤝</span>
+                    </div>
+                    <div class="project-year">2024</div>
+                    <h3 class="project-title">Посилення громад Сумщини</h3>
+                    <p class="project-description">Разом із ПРООН в Україні посилили робочі групи з громадської безпеки та соціальної згуртованості.</p>
+                    <div class="project-result">Організовано заходи для громадськості</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Annual Reports Section with Emojis -->
+    <section class="reports" id="reports">
+        <div class="container">
+            <h2 class="section-title">📄 Річна звітність</h2>
+            <div class="reports-grid">
+                <div class="report-card glassmorphism ripple-card">
+                    <div class="report-icon">
+                        <span class="emoji">📊</span>
+                    </div>
+                    <h3 class="report-title">Звіт 2024</h3>
+                    <p class="report-description">Детальна звітність про діяльність організації за 2024 рік</p>
+                    <a href="#" class="btn btn--outline report-link" onclick="alert('Звіт буде доступний незабаром')">Завантажити PDF</a>
+                </div>
+                <div class="report-card glassmorphism ripple-card">
+                    <div class="report-icon">
+                        <span class="emoji">📈</span>
+                    </div>
+                    <h3 class="report-title">Звіт 2023</h3>
+                    <p class="report-description">Аналіз результатів та фінансової діяльності за 2023 рік</p>
+                    <a href="#" class="btn btn--outline report-link" onclick="alert('Звіт буде доступний незабаром')"> Завантажити PDF</a>
+                </div>
+                <div class="report-card glassmorphism ripple-card">
+                    <div class="report-icon">
+                        <span class="emoji">📋</span>
+                    </div>
+                    <h3 class="report-title">Звіт 2022</h3>
+                    <p class="report-description">Підсумки роботи та досягнення організації за 2022 рік</p>
+                    <a href="#" class="btn btn--outline report-link" onclick="alert('Звіт буде доступний незабаром')">Завантажити PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Coverage Section with Emojis -->
+    <section id="media" class="media section">
+        <div class="container">
+            <h2 class="section-title">Медіа про нас</h2>
+            <div class="media-grid">
+                <a href="https://smr.gov.ua/uk/novini/molod-ta-sport/32615-sumska-molod-pragne-vidnovlyuvati-ta-zminyuvati-gromadu.html" target="_blank" class="media-card ripple-card">
+                    <h3>Сумська міська рада</h3>
+                    <p>Сумська молодь прагне відновлювати та змінювати громаду</p>
+                </a>
+                <a href="https://cukr.city/news/2025/molodizhnyy-plan/" target="_blank" class="media-card ripple-card">
+                    <h3>ЦУКР</h3>
+                    <p>На Сумщині молодь створила проєкти відновлення. Сум’яни запропонували зміни в історичній освіті</p>
+                </a>
+                <a href="https://www.irf.ua/malenkyj-poshtovh-velyka-zmina/" target="_blank" class="media-card ripple-card">
+                    <h3>IRF</h3>
+                    <p>«Маленький поштовх – велика зміна»: як працює проєкт «Імпульс» і хто за ним стоїть</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Team Section with Lime Border Hover and Faster Reveal -->
+    <section id="team" class="team section">
+        <div class="container">
+            <h2 class="section-title">Наша команда</h2>
+            <div class="team-grid">
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczNiPA9BFrUUtIjy_LR3BnXfpEgDKqQa56tXklzih3s7HpEeVF0oy1lN89BRVhXqYeUVHlfJ3QOOYNhQ6_O7wOabqOL0h99NJH8AHkora7fPbQ825-nKdcxnxkU5lAhi8iCSpwTIAFC-9ypMj4uusaa6=w1418-h945-s-no-gm?authuser=1" alt="Максим Бондаренко">
+                    </div>
+                    <h3 class="member-name">Максим Бондаренко</h3>
+                    <p class="member-role">Голова організації</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczMF1Rk2Th67p2JwvpHYcHN-tY6ojnQTbK-m_cE0u6ui3RpUTMz_xtnqPMOonFlrtjF295vTcvsslYwLohjCRIgfWTsXDqUUz0ya4T0nq1u-vbbOB27kb8EYbLZxvAwfV5_Es3tUnP5hJKtJfbp3O1pt=w1418-h945-s-no-gm?authuser=1" alt="Денис Логвиненко">
+                    </div>
+                    <h3 class="member-name">Денис Логвиненко</h3>
+                    <p class="member-role">Голова правління</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczNM6bnwumF7RxYLrHUTnx7PpSlgh4f8l3wzbJf0rmJD2sNy7_qFr32gncjyinUF0uv14d3cKn8403WrWw_hiSw2l4yN90DW9krTkPgWDUrqD99U23hSr_qi0YGMfIQP0FonYYoKtgPjPHGx3kWHIEr4=w1418-h945-s-no-gm?authuser=1" alt="Наталія Авраменко">
+                    </div>
+                    <h3 class="member-name">Наталія Авраменко</h3>
+                    <p class="member-role">Секретар організації</p>
+                </div>
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczOXRbTcPnwNqoVPk0Onkch9QrylEf2EbgB-4zmy-3n4FPjaXc5BqPYwu_ACCwEtTojDaekqv3PIi1RjhjuLj3QLvGQrjrZz8x2DPQgoZnTvCGMeV4d8AwifTJBxfp9LLWcI_Zz0YMOSSQGHVBLcX1-Y=w941-h913-s-no-gm?authuser=1" alt="Анжеліна Єрьоменко">
+                    </div>
+                    <h3 class="member-name">Анжеліна Єрьоменко</h3>
+                    <p class="member-role">Голова відділу зовнішніх комунікацій та медіа</p>
+                </div>
+
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczNBV-kBQqlp_xUzHJlryixwGfUV8N8XEbjFVl6WNmQs0XBUqSkaTrTPwNjEAYt-4Y-pSR6xgrXxpexCsJeEboDRSiMILVIeI_uUrxNvIvNqE3H5mhEfWxwSeUfmn6xeoRk9qOiQOAIP6U25bnyFUIp1=w763-h945-s-no-gm?authuser=1" alt="Ірина Кузіна">
+                    </div>
+                    <h3 class="member-name">Ірина Кузіна</h3>
+                    <p class="member-role">Членкиня організації</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczNB4WGIZKUh8I8ho1MCXTKVrwZOUR060lUU_Nf5uUO38JtaWyPZmW4rv11UDbIHgiVj9OOxSUFQnXIl4Tn6PlNUFtj0qbJIref51hdjnGeN3rF4dbbfZpyIFPUPj93XUcT7pQecrOVVBmbqoW7rJzlW=w630-h945-s-no-gm?authuser=1" alt="Сергій Дубіна">
+                    </div>
+                    <h3 class="member-name">Сергій Дубіна</h3>
+                    <p class="member-role">Член організації</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczMuCbjCRsqpn3qifngNvvGChk_niRHzEsFAF2u8NfjPd6dCCm9lZgjDrLO3mFocX-LxKdZTmC9r1DNwWspt99d72qL5U4j7poEfIm-gmaur2mABJ4nWM6lUua-oOVwdo46V5lO7plNG7trRyrmKAyh4=w630-h945-s-no-gm?authuser=1" alt="Денис Трипольський">
+                    </div>
+                    <h3 class="member-name">Денис Трипольський</h3>
+                    <p class="member-role">Член організації</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczM8LiZgtsw-Refx7S8RyUWHY0ZQLVXDdTrTFclc0RpZ73cRrBNJrgJgJxZDwR3r1P_eha2-_CbTSYTlDXgU9XRyXfTKHoWAAwQXSTMUg3sGfiOVBS3N8t0U7sxkcKS00Oej4hHnhFkLvZHt9Pweznde=w630-h945-s-no-gm?authuser=1" alt="Микола Носик">
+                    </div>
+                    <h3 class="member-name">Микола Носик</h3>
+                    <p class="member-role">Член організації</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Partners Section -->
+    <section id="partners" class="partners section">
+        <div class="container">
+            <h2 class="section-title partners-title">Наші партнери</h2>
+            <div class="partners-track">
+            
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMoPkZKN_bfLVSmHXC5Q_aACPXbe4rkvtjTK8WwI1UM8ni3rt_sEARj9UThRIuOto5XzVgr3jgb7PF0S57lIjn5LQ9XKq994CQuIMu-G9wzvgNO5mxvrY1IEEGXcINroRFvp4hndZ-DvdekZz-7ESO5=w913-h913-s-no-gm?authuser=1" alt="Партнер 1"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPA31h2WB_oFUCqCpGhximHqBgODEmHWCc0AnHKcdOjbr0qQ2HwYQ4zIV6NBEGr9c7X7AapZTAC-3XW3QVNJrMsUkgDgFiqixbgv1tLsstn4O0d4uNRA0j_SxVmiKhGuaS-vF0xwwDpW1m7YqkQ856a=w180-h383-s-no-gm?authuser=1" alt="Партнер 2"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPSC-pcSba199vmVOEWBwFwSYYoEdB19xF1QzW8IvlWqhe6vbg4jqYjKpo7qUCtLleAdGIFbHo-bRBNSiZu98Uzs3q9w5FTSBajcxnnBDjho9a4j9rlZ7jx6LDBps_Nh2f6GUNl0s9PA3wmaLFtCMD0=w628-h534-s-no-gm?authuser=1" alt="Партнер 3"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczO9SeNfREROrTuuGTH-okvqbM-x6Xc5VIx8TANCCGAhpgYgWpYi0ZvZHQ45AVfTSb3XSrDKKait7geYVllNpe80Ez8QoVDUaeMfZVF-UF6DW4AbO4fWb-jWniv6Iw5XdiDxi9Ds-vnGdjsdyanNU0KQ=w174-h60-s-no-gm?authuser=1" alt="Партнер 4"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPVmdgJBNPchsB1dnnU_MzavIbB79Gj98tRADv_nw-R6QhrJmVyhlr-zStPR82T8gqA8D3loksjCUfBLSM_1SMtGt9i5PiPcQvEk7cIXcLIuj5eCP9JsiYTkiloggNgUCfLhPYsZAF3yo0DxrB5_cPW=w237-h250-s-no-gm?authuser=1" alt="Партнер 5"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczO48PV1Rxw_oBRyMDnnaSvmRHTaLs6dxcjCHGE9byJRYvTtz_UAD1RK48UoF0RHyNkb2nM8JrCSb4PFVyhpdSKT80tIvqrd6hjw6W4MGX2Tzh67i0hAYUBEXuCiE-8VIGUawrWWtHDgFeFN8rHxZf_4=w443-h416-s-no-gm?authuser=1" alt="Партнер 6"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczOpY-oUldVWnu8iLmOHtk0eNk4YY2Bq-cj58U4p30iRt_xDzD96SQvK-i8tDcPXNLnBASl4JzXDb6ACQJ82eFoPBs5EPwk6-oyXsxw7g36sk4TTVjtYKRYkzxMnbtnLjNaLGo3GgKRX853UgmtqGec=w1136-h381-s-no-gm?authuser=1" alt="Партнер 7"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczM1Zz1jeR34uXrc6zXAaM5GQADxhsGW41rj7yaeZ3XG_f_ItacTQbcMqWhTqzc0VQGkV2qODVGAuOyDDaD573Sw9Buh8YdvwAhGTxgrxzjqVk7qIwsfW_F4tClndkuJy-Q22nkNiwuNQItYAvgvz_k=w809-h478-s-no-gm?authuser=1" alt="Партнер 8"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczOxl_gOOcAGFpA-29-jPlewt-8IGJ8cGCQ4AsItabg_7zw06HtM1VzAqMXe2TdOak8zS2YBil2B-MJCiZBkAjpX2OxQ1pMCmS48xUL6Y2bROOsZdHPuComJAVBn4pS0sJHYOSBqVVding64mfhBBvHH=w567-h344-s-no-gm?authuser=1" alt="Partner 9"></div>
+
+<div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczNyEUn_JjAAhiAxrj1TjyNXdI3_Z8MXYb0EVD6hYsnv3PsbPLNTgEMplkS0Wrojcm_nSYUFhxHQzd_AwHx1jRfT-Bz_BvEpZEqD8gjRM2so6tq7w8wH0PW-I5UpbGqQtsQOaMWN3PSaBB7TaJyR1v0n=w441-h266-s-no-gm?authuser=1" alt="Partner 10"></div>
+
+<div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMZDAXBh8CBoy6AecPKYiPDSto5eFBQfIjj-gU1vtMtFPWsUNEJMo0hlgpdeyzXb9NhBAtKM4fI0f7FCkt02Xi0CQYTlMkBbQK82Wn4dl0B4afQ1zKJP9e92rKuGwXJoaSQjLV-u1kIsXVzcMH12eLc=w501-h313-s-no-gm?authuser=1" alt="Partner 11"></div>
+
+<div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMhEmpFGrQ-2ujbyCQyDIvfgaFqmxa9vkiisdSJg-lX9yDkXsOIyRAoGPhShwI2P4Pn44I52MbIXdpHAeUp9fIkye17V8bJ9CKLYUr6vPAfcM8bQbwyCPMFcvGubf_sgj-AvxCn1KYJ2sg16RBxNK-S=w546-h218-s-no-gm?authuser=1" alt="Partner 12"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMoPkZKN_bfLVSmHXC5Q_aACPXbe4rkvtjTK8WwI1UM8ni3rt_sEARj9UThRIuOto5XzVgr3jgb7PF0S57lIjn5LQ9XKq994CQuIMu-G9wzvgNO5mxvrY1IEEGXcINroRFvp4hndZ-DvdekZz-7ESO5=w913-h913-s-no-gm?authuser=1" alt="Партнер 1"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPA31h2WB_oFUCqCpGhximHqBgODEmHWCc0AnHKcdOjbr0qQ2HwYQ4zIV6NBEGr9c7X7AapZTAC-3XW3QVNJrMsUkgDgFiqixbgv1tLsstn4O0d4uNRA0j_SxVmiKhGuaS-vF0xwwDpW1m7YqkQ856a=w180-h383-s-no-gm?authuser=1" alt="Партнер 2"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPSC-pcSba199vmVOEWBwFwSYYoEdB19xF1QzW8IvlWqhe6vbg4jqYjKpo7qUCtLleAdGIFbHo-bRBNSiZu98Uzs3q9w5FTSBajcxnnBDjho9a4j9rlZ7jx6LDBps_Nh2f6GUNl0s9PA3wmaLFtCMD0=w628-h534-s-no-gm?authuser=1" alt="Партнер 3"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczO9SeNfREROrTuuGTH-okvqbM-x6Xc5VIx8TANCCGAhpgYgWpYi0ZvZHQ45AVfTSb3XSrDKKait7geYVllNpe80Ez8QoVDUaeMfZVF-UF6DW4AbO4fWb-jWniv6Iw5XdiDxi9Ds-vnGdjsdyanNU0KQ=w174-h60-s-no-gm?authuser=1" alt="Партнер 4"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPVmdgJBNPchsB1dnnU_MzavIbB79Gj98tRADv_nw-R6QhrJmVyhlr-zStPR82T8gqA8D3loksjCUfBLSM_1SMtGt9i5PiPcQvEk7cIXcLIuj5eCP9JsiYTkiloggNgUCfLhPYsZAF3yo0DxrB5_cPW=w237-h250-s-no-gm?authuser=1" alt="Партнер 5"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczO48PV1Rxw_oBRyMDnnaSvmRHTaLs6dxcjCHGE9byJRYvTtz_UAD1RK48UoF0RHyNkb2nM8JrCSb4PFVyhpdSKT80tIvqrd6hjw6W4MGX2Tzh67i0hAYUBEXuCiE-8VIGUawrWWtHDgFeFN8rHxZf_4=w443-h416-s-no-gm?authuser=1" alt="Партнер 6"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczOpY-oUldVWnu8iLmOHtk0eNk4YY2Bq-cj58U4p30iRt_xDzD96SQvK-i8tDcPXNLnBASl4JzXDb6ACQJ82eFoPBs5EPwk6-oyXsxw7g36sk4TTVjtYKRYkzxMnbtnLjNaLGo3GgKRX853UgmtqGec=w1136-h381-s-no-gm?authuser=1" alt="Партнер 7"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczM1Zz1jeR34uXrc6zXAaM5GQADxhsGW41rj7yaeZ3XG_f_ItacTQbcMqWhTqzc0VQGkV2qODVGAuOyDDaD573Sw9Buh8YdvwAhGTxgrxzjqVk7qIwsfW_F4tClndkuJy-Q22nkNiwuNQItYAvgvz_k=w809-h478-s-no-gm?authuser=1" alt="Партнер 8"></div>
+            
+           
+<div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczOxl_gOOcAGFpA-29-jPlewt-8IGJ8cGCQ4AsItabg_7zw06HtM1VzAqMXe2TdOak8zS2YBil2B-MJCiZBkAjpX2OxQ1pMCmS48xUL6Y2bROOsZdHPuComJAVBn4pS0sJHYOSBqVVding64mfhBBvHH=w567-h344-s-no-gm?authuser=1" alt="Partner 9"></div>
+
+<div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczNyEUn_JjAAhiAxrj1TjyNXdI3_Z8MXYb0EVD6hYsnv3PsbPLNTgEMplkS0Wrojcm_nSYUFhxHQzd_AwHx1jRfT-Bz_BvEpZEqD8gjRM2so6tq7w8wH0PW-I5UpbGqQtsQOaMWN3PSaBB7TaJyR1v0n=w441-h266-s-no-gm?authuser=1" alt="Partner 10"></div>
+
+<div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMZDAXBh8CBoy6AecPKYiPDSto5eFBQfIjj-gU1vtMtFPWsUNEJMo0hlgpdeyzXb9NhBAtKM4fI0f7FCkt02Xi0CQYTlMkBbQK82Wn4dl0B4afQ1zKJP9e92rKuGwXJoaSQjLV-u1kIsXVzcMH12eLc=w501-h313-s-no-gm?authuser=1" alt="Partner 11"></div>
+
+<div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMhEmpFGrQ-2ujbyCQyDIvfgaFqmxa9vkiisdSJg-lX9yDkXsOIyRAoGPhShwI2P4Pn44I52MbIXdpHAeUp9fIkye17V8bJ9CKLYUr6vPAfcM8bQbwyCPMFcvGubf_sgj-AvxCn1KYJ2sg16RBxNK-S=w546-h218-s-no-gm?authuser=1" alt="Partner 12"></div>
+</div>
+        </div>
+    </section>
+
+
+    <!-- Support Section with Emojis and Purple Border Hover -->
+    <section class="support" id="support">
+        <div class="container">
+            <h2 class="section-title">Як підтримати?</h2>
+            <div class="support-grid">
+                <div class="support-card support-hover-enhanced glassmorphism ripple-card" data-support-type="volunteer">
+                    <div class="support-icon">
+                        <span class="emoji">🙋‍♀️</span>
+                    </div>
+                    <h3 class="support-title">💪 Долучитися до змін</h3>
+                    <p class="support-subtitle">Стати частиною спільноти, що творить зміни в Сумській області</p>
+                    <p class="support-description">Долучайся до наших проєктів, допомагай організовувати заходи та розвивати громади</p>
+                    <ul class="support-benefits">
+                        <li>Участь у цікавих проєктах</li>
+                        <li>Розвиток навичок</li>
+                        <li>Нові знайомства</li>
+                        <li>Досвід громадської роботи</li>
+                    </ul>
+                    <a href="https://forms.gle/2qUZ3qeWJUA7jqC96" class="btn btn--primary btn--pulse support-btn">
+                        <span class="btn-loading hidden">
+                            <svg width="20" height="20" viewBox="0 0 50 50" class="spinner">
+                                <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dashoffset="125.664" stroke-dasharray="157.08" />
+                            </svg>
+                        </span>
+                        <span class="btn-text">✉️ Написати нам</span>
+                    </a>
+                </div>
+                <div class="support-card support-hover-enhanced glassmorphism ripple-card" data-support-type="partnership">
+                    <div class="support-icon">
+                        <span class="emoji">🤝</span>
+                    </div>
+                    <h3 class="support-title">🤝 Партнерство</h3>
+                    <p class="support-subtitle">Співпрацюйте з нами як організація, бізнес чи експерт для масштабування змін</p>
+                    <p class="support-description">Створюйте проєкти разом і досягайте більших результатів для молоді й громад</p>
+                    <ul class="support-benefits">
+                        <li>Обмін досвідом</li>
+                        <li>Мережа контактів</li>
+                        <li>Соціальний вплив</li>
+                        <li>Різні види співпраці</li>
+                    </ul>
+                    <a href="mailto:go.ligazmin@gmail.com" class="btn btn--primary btn--pulse support-btn">
+                        <span class="btn-loading hidden">
+                            <svg width="20" height="20" viewBox="0 0 50 50" class="spinner">
+                                <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dashoffset="125.664" stroke-dasharray="157.08" />
+                            </svg>
+                        </span>
+                        <span class="btn-text">💬 Обговорити</span>
+                    </a>
+                </div>
+                <div class="support-card support-hover-enhanced glassmorphism ripple-card" data-support-type="financial">
+                    <div class="support-icon">
+                        <span class="emoji">💰</span>
+                    </div>
+                    <h3 class="support-title">💳 Фінансова підтримка</h3>
+                    <p class="support-subtitle">Ваші кошти допомагають реалізовувати більше проєктів та охоплювати більше учасників</p>
+                    <p class="support-description">Ваші кошти допомагають реалізовувати більше проєктів та охоплювати більше учасників</p>
+                    <ul class="support-benefits">
+                        <li>Прозорість використання</li>
+                        <li>Звіти про результати</li>
+                        <li>Можливість цільової підтримки</li>
+                        <li>Різні зміни в громадах</li>
+                    </ul>
+                    <a href="mailto:go.ligazmin@gmail.com" class="btn btn--primary btn--pulse support-btn">
+                        <span class="btn-loading hidden">
+                            <svg width="20" height="20" viewBox="0 0 50 50" class="spinner">
+                                <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dashoffset="125.664" stroke-dasharray="157.08" />
+                            </svg>
+                        </span>
+                        <span class="btn-text">💚 Підтримати</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updated Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Лівий стовпчик: логотип + опис організації -->
+                <div class="footer-column footer-column--info">
+                    <div class="footer-logo">
+                        <span class="logo-text footer-org-name">Ліга змін</span>
+                    </div>
+                    <div class="footer-org-info">
+                        <h4 class="org-full-name footer-org-legal">ГРОМАДСЬКА ОРГАНІЗАЦІЯ «ЛІГА ЗМІН»</h4>
+                        <div class="org-details">
+                            <p class="footer-edrpou">
+                                <strong>ЄДРПОУ:</strong>
+                                <span class="footer-edrpou-text">43663887</span>
+                            </p>
+                            <p class="footer-address">
+                                <strong class="footer-address-label">Адреса:</strong>
+                                <span class="footer-address-text">
+                                    40002, Україна, Сумська обл., місто Суми,
+                                    вулиця Сірожупанної Дивізії, будинок 12/2
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Громадська організація, заснована в 2020 році групою ініціативної молоді.
+                        Ми працюємо над розвитком спільнот громадян Сумської області.
+                    </p>
+                </div>
+
+                <!-- Навігація -->
+                <div class="footer-column footer-column--nav">
+                    <h4 class="footer-title footer-nav-title">Навігація</h4>
+                    <div class="footer-links">
+                        <a href="#about" class="footer-link">Про нас</a>
+                        <a href="#results" class="footer-link">Результати</a>
+                        <a href="#projects" class="footer-link">Проєкти</a>
+                        <a href="#reports" class="footer-link">Звітність</a>
+                        <a href="#media" class="footer-link">Медіа</a>
+                        <a href="#team" class="footer-link">Команда</a>
+                        <a href="#partners" class="footer-link">Партнери</a>
+                        <a href="#support" class="footer-link">Підтримка</a>
+                        <a href="#contact" class="footer-link">Контакти</a>
+                    </div>
+                </div>
+
+                <!-- Контакти -->
+                <div class="footer-column footer-column--contacts">
+                    <h4 class="footer-title footer-contacts-title">Контакти</h4>
+                    <div class="footer-contacts">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <a href="mailto:go.ligazmin@gmail.com" class="contact-link">go.ligazmin@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <a href="tel:+380666107548" class="contact-link">+38 (066) 610-75-48</a>
+                        </div>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/league.of.changes" target="_blank" class="social-link" aria-label="Facebook">
+                            <!-- SVG Facebook -->
+                        </a>
+                        <a href="https://www.instagram.com/league.of.changes/" target="_blank" class="social-link" aria-label="Instagram">
+                            <!-- SVG Instagram -->
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+             <div class="footer-bottom">
+     
+     <div class="project-disclaimer">
+         <p class="disclaimer-text">
+             Сайт розроблений у межах Проєкту «Імпульс», що реалізовується Міжнародним фондом «Відродження» та Фондом Східна Європа за фінансування Норвегії (Norad) та Швеції (Sida). Зміст матеріалу не обов'язково відображає позицію Міжнародного фонду «Відродження», Фонду Східна Європа, Уряду Норвегії та Уряду Швеції.
+         </p>
+     </div>
+
+     
+     <p class="footer-copy">© 2025 Громадська організація «Ліга змін». Всі права захищені.</p>
+ </div>
+        </div>
+    </footer>
+
+
+    <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Команда ГО: хто потрібен, де шукати і як не втратити в перший місяць — Ліга змін</title>
+    <meta name="description" content="Репортаж з тренінгу «Спроможні разом» для молодіжних організацій Сумщини">
+    <meta name="referrer" content="no-referrer">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/pw/AP1GczNCdzN_euF83_qtjtAJOZNARAUXX42v7X5Gqz4SiIEoUgbuVplvFQFgFrdgwkxq_Znu3UDrIu0VLB67nTY5yXyAqYDY-0KBte6apLDtparzuPpZH6V1kdNRAaFWfNzyKeVAVpxJfs9OzItIrSFgtknL=w624-h652-s-no-gm?authuser=1">
+    <style>
+        .article-page { padding-top: 100px; padding-bottom: 80px; background: #f8f7fc; min-height: 100vh; }
+        .breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 32px; font-size: 0.875rem; color: #888; }
+        .breadcrumb a { color: #6915C3; text-decoration: none; font-weight: 500; transition: color 0.2s; }
+        .breadcrumb a:hover { color: #431180; }
+        .breadcrumb-sep { color: #ccc; }
+        .article-wrapper { max-width: 760px; margin: 0 auto; }
+        .article-meta { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; flex-wrap: wrap; }
+        .article-category { display: inline-block; background: linear-gradient(135deg,#6915C3,#9B4DCA); color: #fff; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; }
+        .article-date { font-size: 0.875rem; color: #999; }
+        .article-title { font-size: clamp(1.75rem,4vw,2.6rem); font-weight: 800; line-height: 1.25; color: #1a1a2e; margin-bottom: 16px; }
+        .article-lead { font-size: 1.1rem; line-height: 1.75; color: #555; margin-bottom: 40px; padding-bottom: 32px; border-bottom: 1px solid rgba(105,21,195,0.12); }
+        .article-body { font-size: 1rem; line-height: 1.85; color: #333; }
+        .article-body p { margin-bottom: 22px; }
+        .article-body h2 { font-size: 1.4rem; font-weight: 800; color: #1a1a2e; margin: 48px 0 16px; padding-left: 16px; border-left: 4px solid #6915C3; }
+        .article-body h3 { font-size: 1.1rem; font-weight: 700; color: #1a1a2e; margin: 32px 0 12px; }
+        .article-photo { margin: 36px 0; border-radius: 16px; overflow: hidden; background: linear-gradient(135deg,#ede8f7,#f3effc); border: 1px solid rgba(105,21,195,0.1); }
+        .article-photo img { width: 100%; height: auto; display: block; border-radius: 16px 16px 0 0; object-fit: cover; }
+        .article-photo-placeholder { width: 100%; height: 340px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #9B4DCA; }
+        .article-photo-placeholder svg { opacity: 0.4; }
+        .article-photo-placeholder span { font-size: 0.85rem; font-weight: 500; opacity: 0.6; }
+        .article-photo figcaption { font-size: 0.8rem; color: #888; text-align: center; padding: 10px 20px 14px; font-style: italic; }
+        .article-photo--portrait .article-photo-placeholder { height: 480px; }
+        .article-quote { margin: 36px 0; padding: 28px 32px; background: linear-gradient(135deg,rgba(105,21,195,0.05),rgba(155,77,202,0.05)); border-left: 4px solid #6915C3; border-radius: 0 16px 16px 0; }
+        .article-quote p { font-size: 1.05rem; line-height: 1.75; color: #333; font-style: italic; margin-bottom: 8px; }
+        .article-quote p:last-child { margin-bottom: 0; }
+        .article-quote cite { font-size: 0.875rem; font-weight: 600; color: #6915C3; font-style: normal; }
+        .mistakes-list { margin: 0 0 24px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
+        .mistakes-list li { padding: 16px 20px; background: #fff; border-radius: 12px; border: 1px solid rgba(105,21,195,0.08); font-size: 0.95rem; line-height: 1.7; }
+        .steps-list { margin: 0 0 24px; padding: 0; list-style: none; counter-reset: steps; display: flex; flex-direction: column; gap: 16px; }
+        .steps-list li { counter-increment: steps; display: flex; gap: 16px; align-items: flex-start; }
+        .steps-list li::before { content: counter(steps); min-width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg,#562797,#9B4DCA); color: #fff; font-weight: 800; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
+        .steps-list li div { flex: 1; }
+        .steps-list li strong { display: block; font-size: 1rem; color: #1a1a2e; margin-bottom: 4px; }
+        .steps-list li p { margin: 0; font-size: 0.9rem; color: #555; line-height: 1.65; }
+        .article-disclaimer { margin-top: 48px; padding: 20px 24px; background: rgba(105,21,195,0.04); border: 1px solid rgba(105,21,195,0.15); border-radius: 12px; font-size: 0.82rem; line-height: 1.7; color: #777; }
+        .article-disclaimer p { margin: 0; }
+        .article-disclaimer a { color: #6915C3; text-decoration: underline; text-underline-offset: 2px; }
+        .article-back { display: inline-flex; align-items: center; gap: 8px; margin-top: 48px; color: #6915C3; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: gap 0.2s; }
+        .article-back:hover { gap: 12px; }
+        @media (max-width: 768px) {
+            .article-page { padding-top: 88px; }
+            .article-photo-placeholder { height: 220px; }
+            .article-photo--portrait .article-photo-placeholder { height: 320px; }
+            .article-quote { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="custom-cursor"></div>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczNG9JJAtjeioZ8vLbUIWo9zo6OaYbaUqy2ZLL0UcCcOUyak7zHyXCZoG4Ji5xS2P8ZuiIETEBWF2V1VC7CipghxVIrPvO133kp0J-Mz0gGQB_Hg9kLZquQnNN5bOo9VnvApxtLEyRpZNDfEGeSOge8_=w1560-h359-s-no-gm?authuser=1" alt="Ліга змін" class="logo-navbar">
+                    </a>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html#about" class="nav-link">Про нас</a>
+                    <a href="news.html" class="nav-link active" data-key="news">Новини</a>
+                    <a href="index.html#results" class="nav-link">Результати</a>
+                    <a href="index.html#projects" class="nav-link">Проєкти</a>
+                    <a href="index.html#reports" class="nav-link">Звітність</a>
+                    <a href="index.html#media" class="nav-link">Медіа</a>
+                    <a href="index.html#team" class="nav-link">Команда</a>
+                    <a href="index.html#partners" class="nav-link">Партнери</a>
+                    <a href="index.html#support" class="nav-link">Підтримка</a>
+                    <a href="index.html#contact" class="nav-link">Контакти</a>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Відкрити меню"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="article-page">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Навігація по сайту">
+                <a href="index.html" class="breadcrumb-home">Головна</a>
+                <span class="breadcrumb-sep">›</span>
+                <a href="news.html">Новини</a>
+                <span class="breadcrumb-sep">›</span>
+                <span class="breadcrumb-current">Команда ГО: хто потрібен, де шукати і як не втратити в перший місяць</span>
+            </nav>
+
+            <div class="article-wrapper">
+                <div class="article-meta">
+                    <span class="article-category">Проєкти</span>
+                    <span class="article-date">Серпень 2026</span>
+                </div>
+
+                <h1 class="article-title">Команда ГО: хто потрібен, де шукати і як не втратити в перший місяць</h1>
+
+                <p class="article-lead">72% організацій в Україні заявляють про нестачу кадрів. Мобілізація, міграція, вигорання, низька оплата — причини зрозумілі. Але є ще одна, про яку говорять рідше: відсутність системи. 8–9 серпня в Полтаві ГО «Ліга змін» провела тренінг «Спроможні разом» для 25 представників 11 молодіжних організацій та об'єднань Сумщини.</p>
+
+                <article class="article-body">
+
+                    <figure class="article-photo" id="sr-photo-1">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczM6MyWemisJipPWotfdGhO7XcNwy56e-BFWUl7TaN8MIasyYOcjaUYkE-Ha39yp5yXJH2dzPAfZ7pBk88IdagQL1UA61iRdKR1j07Xjsvbxiley8YuEtRa-MJXR462zC5JpnoQWrDBtZi5DEiP5eK7G=w1470-h828-s-no-gm?authuser=1" alt="Тренінг «Спроможні разом», серпень 2026 року" loading="lazy">
+                        <figcaption>Тренінг «Спроможні разом», серпень 2026 року</figcaption>
+                    </figure>
+
+                    <p>Хаос, поєднання ролей, пошук людей «коли вже горить» і підхід «знайти і забути» — саме з цим прийшли учасники. Два дні інтенсивної роботи: від того, хто має бути в команді, до того, як цю людину знайти, ввести в роботу і не втратити за перший місяць.</p>
+
+                    <p>Спікерами та фасилітаторами виступили Максим Бондаренко (Голова ГО «Ліга змін»), Денис Логвиненко (Голова Правління ГО «Ліга змін»), Наталія Авраменко (Секретар ГО «Ліга змін») та Юлія Царук (Співзасновниця VIRAgency, 18 років управлінського досвіду, коуч ICF).</p>
+
+                    <figure class="article-photo" id="sr-photo-2">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczOIs8Ui-BJ0g0sJ-rrFgheXXIe9ZrL1fujfQXG0r2E7GkbclAyK0XqYavJ8uLCP8Kv8XjHZmVnlzXe0VduWzrBLBCeToxsXfwC8-koXY353YdwrCp8CUM3AYvJzvPl1Bizv-U6OjVQw4Nebc6r3J_Mx=w1369-h913-s-no-gm?authuser=1" alt="Учасники тренінгу «Спроможні разом», 2026 рік" loading="lazy">
+                        <figcaption>Учасники тренінгу «Спроможні разом», 2026 рік</figcaption>
+                    </figure>
+
+                    <p>Перше, що зробили на тренінгу — відповіли на просте питання: хто має бути в команді? Учасники працювали в групах і формували моделі команд для трьох масштабів: 3–5 осіб, 6–10 і 10+. Результат — не теоретична схема, а колективний досвід 11 організацій, які працюють в реальних умовах прикордонного регіону.</p>
+
+                    <h2>Команда 3–5 осіб: мінімум для функціонування</h2>
+
+                    <p>На старті кожна людина закриває 2–3 ролі одночасно. Учасники визначили п'ять ключових функцій, без яких організація не може працювати:</p>
+
+                    <p><strong>Голова</strong> — лідер, ядро команди. Задає напрям, приймає рішення, часто сам шукає ресурси і координує всі процеси. На етапі 3–5 людей це людина-оркестр, яка тримає «руку на пульсі».</p>
+                    <p><strong>Програмний менеджер / молодіжний працівник</strong> — ключова роль для молодіжної ГО. Це той, хто працює безпосередньо з молоддю: створює програми, проводить заходи, залучає зовнішніх експертів. Без цієї людини організація ризикує перетворитися на грантовий офіс — є проєкти, але немає діяльності для людей.</p>
+                    <p><strong>Фандрейзер</strong> — шукає ресурси, за рахунок яких команда проводить заходи. На цьому етапі часто суміщає з написанням грантових заявок.</p>
+                    <p><strong>Комунікаційник</strong> — соцмережі, фото, відео, контакт із зовнішнім світом. Часто суміщає з адміністративною координацією.</p>
+                    <p><strong>Адмін</strong> — бухгалтерія, логістика, документи. Роль, яку найчастіше «розкидують» між усіма — і це проблема, бо без відповідального за бекофіс рано чи пізно щось провалюється.</p>
+
+                    <figure class="article-photo" id="sr-photo-3">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczMfFWG0sbfYJ3fmvhvB6bTr5D0HRftAVKIp1T68GLlVt1zt4ZuYNF7IVgKvEQcUPUeaoZVmIwAib5E_pLVLxWPd6EFYMn0tIqMPDA3nK-xCv6DQ1fLa0lGCGBcSyD11p845l4teoIei7X9wwU4zQ8cA=w1369-h913-s-no-gm?authuser=1" alt="Робота учасників у командах, 2026 рік" loading="lazy">
+                        <figcaption>Робота учасників у командах, 2026 рік</figcaption>
+                    </figure>
+
+                    <h2>Команда 6–10 осіб: масштабування</h2>
+
+                    <p>Функції починають розподілятися між окремими людьми. Головні зміни:</p>
+
+                    <p><strong>Проєктний менеджер</strong> відділяється від програмного. Проєктний — керує конкретним грантом (бюджет, терміни, звітність). Програмний — думає, що організація робить для молоді системно. Без цього розмежування ГО починає жити від гранту до гранту, втрачаючи стратегічний фокус.</p>
+                    <p><strong>SMM-спеціаліст</strong> відділяється від комунікаційника. Один монтує Reels, інший будує партнерства з донорами — це різні навички і різні люди.</p>
+                    <p><strong>Фінансовий менеджер</strong> з'являється окремо від адміна. Коли бюджет переходить за 500 тис./рік і є два донори одночасно — потрібна людина, яка розуміє фінансові потоки, а не просто «рахує чеки».</p>
+                    <p><strong>Психолог / людина з well-being.</strong> Молодіжна ГО працює з підлітками — один некоректний захід може завдати шкоди. Плюс — турбота про команду, яка вигорає.</p>
+
+                    <h2>Команда 10+ осіб: вузька спеціалізація</h2>
+
+                    <p>З'являються HR (системна робота з людьми: онбординг, розвиток, запобігання вигоранню), MEAL-спеціаліст (моніторинг та оцінка — без нього організація не може показати донорам результати), супервізор (контроль якості заходів), координатор офісу та господарський блок.</p>
+
+                    <p>Головна помилка на цьому етапі — не ввести HR і MEAL. Організація росте, люди вигорають, якість падає, донори питають «де результати?» — і все тримається на ентузіазмі однієї людини.</p>
+
+                    <figure class="article-photo" id="sr-photo-4">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczP5whQCvrKGLJR1CsZjsRFm3fdVKAGTK5EF_60VHbK7oWsRtuncT9QnIKaifMDOC9pdQgTdBiTiVdnGFYKkF2AzrzzSe5tcSUpMy8UVf294vNYS0QOt05cLbbB48QXvwaBDKTVwyKtO_gEtsuQlSHXN=w1369-h913-s-no-gm?authuser=1" alt="Робота учасників у командах, 2026 рік" loading="lazy">
+                        <figcaption>Робота учасників у командах, 2026 рік</figcaption>
+                    </figure>
+
+                    <h2>П'ять типових помилок при пошуку людей</h2>
+
+                    <p>Юлія Царук із VIRAgency виділила п'ять типових помилок, які роблять організації при пошуку людей. Учасники тренінгу впізнали кожну:</p>
+
+                    <ul class="mistakes-list">
+                        <li><strong>Шукати «коли вже горить».</strong> Проєкт стартує через тиждень, а координатора ще немає. Залучення має бути постійним потоком контактів, а не аварійною операцією.</li>
+                        <li><strong>Однаковий підхід до волонтера, члена і працівника.</strong> Це три різні людини з різними мотиваціями. Волонтер шукає досвід і спільноту. Член — причетність і вплив на рішення. Працівник — стабільність і розвиток. Один шаблон не працює.</li>
+                        <li><strong>Не мати портрету кандидата.</strong> «Нам потрібна людина» — це не портрет. Портрет це місія посади, навички, цінності і KPI.</li>
+                        <li><strong>Знайти і забути.</strong> Людина прийшла — і одразу в бій без плану, без ментора, без зрозумілих очікувань. Перший місяць вирішує 70% майбутнього.</li>
+                        <li><strong>Нереалістичні очікування.</strong> Особливо актуально для молодіжних ГО: очікувати від 19-річного волонтера того ж, що від штатного працівника з п'ятирічним досвідом.</li>
+                    </ul>
+
+                    <figure class="article-photo" id="sr-photo-5">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczM8nYgLdSV5bGqWBSEm0PDdd2MPhblBaVB3o8ysbE1CRAm4594L_wIK9kZnDNsgVhZ6LapLwCtpNfnbd604PPIr0uKeGVE0Vlvh38QY0J_kAnSEHJGPYIrQ6T6fxr48Swm2W-tNJIynLYL8QIh7oXnr=w1369-h913-s-no-gm?authuser=1" alt="Юлія Царук під час інформаційної сесії із залучення людей, 2026 рік" loading="lazy">
+                        <figcaption>Юлія Царук під час інформаційної сесії із залучення людей, 2026 рік</figcaption>
+                    </figure>
+
+                    <h2>Алгоритм із чотирьох кроків</h2>
+
+                    <p>Головний меседж тренінгу: залучення і утримання — це система, а не разові дії. Юлія Царук запропонувала алгоритм із чотирьох кроків, який працює навіть для організації з п'ятьма людьми.</p>
+
+                    <ul class="steps-list">
+                        <li>
+                            <div>
+                                <strong>Портрет кандидата</strong>
+                                <p>Перш ніж шукати — зрозуміти, кого шукаєш. Чотири елементи: місія посади (що має бути результатом і як це впливає на організацію в цілому), навички (досвід, що може, що вміє, чи можна довчити), цінності (які, про що, чому саме ці) і KPI (на перший період, на півріччя, на рік). Навіть якщо шукаєш волонтера на 5 годин на тиждень — опиши, що ця людина має робити і що отримає. Невизначеність вбиває мотивацію швидше за будь-що.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>Найм</strong>
+                                <p>Три складових: опис вакансії (про організацію, формат, місію, обов'язки, умови), канали (Work.ua, Happy Monday, Telegram-пабліки, соцмережі, волонтерські платформи, місцеві ЗМІ, навчальні заклади і «приведи свою людину») та співбесіда. Співбесіда — це взаємна перевірка, а не допит. Обов'язково — зворотний зв'язок кожному кандидату, навіть якщо відмовляєте.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>Онбординг</strong>
+                                <p>План на перший місяць, призначений ментор/наставник, зрозумілі KPI і точки перевірки. «Перший місяць вирішує 70% майбутнього» — фраза, яку Юлія Царук повторила кілька разів. У перший тиждень — корпоративна пошта, вітальний лист, знайомство з NDA і офером, посадова інструкція. У перший місяць — знайомство з командою, доступ до всіх робочих інструментів, перші завдання з чітким зворотним зв'язком.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>Адаптація</strong>
+                                <p>Онбординг — це документи і процеси. Адаптація — це про відчуття: чи я тут на місці? Чи мене чують? Чи я розумію, навіщо я тут? Ментор/наставник, регулярні one-on-one, відкритість до запитань і право на помилку — ось що утримує людину після першого місяця. Усе це тримається на двох основах: місія і цінності організації та підтримка залученості й мотивації (не лише гроші — визнання, розвиток, спільнота).</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <figure class="article-photo" id="sr-photo-6">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczP3J4vepxc6rGggSWuJFgRm2VC_pCEEqTyTXJl3pw3ayAL5pvorxM8r3647fxZUm-MSNljf_FMCVyQ1zPZ37Is1aGzoyNb7rJVB1vcK6Nl_8q_LoFHM7ll3YIqhcdEZCV_3cYxypcCCHOz7zQFwlNHj=w1369-h913-s-no-gm?authuser=1" alt="Робота в групах з напрацювання алгоритму взаємодії з командами, 2026 рік" loading="lazy">
+                        <figcaption>Робота в групах з напрацювання алгоритму взаємодії з командами, 2026 рік</figcaption>
+                    </figure>
+
+                    <h2>Другий день: стратегічні документи і ШІ</h2>
+
+                    <p>Другий день тренінгу був присвячений стратегічним документам і внутрішньому аудиту. Максим Бондаренко провів розбір структурних документів організації: статут, стратегія розвитку, положення, операційні плани — і чек-лист, за яким учасники тут же перевірили власні документи. Ті, в кого документів ще не було — почали формувати їх під час сесії.</p>
+
+                    <p>Наталія Авраменко розібрала ключові зони внутрішнього аудиту: фінансові документи, кадрові політики, відповідність статуту. Звучить формально — але для організацій, які хочуть залучати серйозне фінансування, це базова гігієна.</p>
+
+                    <p>Окремий блок — практичне застосування ШІ для написання внутрішніх політик. Денис Логвиненко показав, як за допомогою штучного інтелекту швидко створювати шаблони положень, правил взаємодії та інших документів. Учасники одразу почали створювати драфти базових політик для своїх організацій.</p>
+
+                    <figure class="article-photo" id="sr-photo-7">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczPkl00dv06vlKYtg_TFb54AViwzBSk20jvffYdEo5nKL7eryl7LSJhYg9MZA7OnzJQYi-6rte-2niAuM7d0JpLmtstXEbLZ9KH6IbSOEwRsOIMuvRtu_j0hbTFobkV3I007V2oHxqWhbFZX9YNUKQaj=w1369-h913-s-no-gm?authuser=1" alt="Сесія з напрацювання політик та процедур організацій з використанням ШІ, 2026 рік" loading="lazy">
+                        <figcaption>Сесія з напрацювання політик та процедур організацій з використанням ШІ, 2026 рік</figcaption>
+                    </figure>
+
+                    <h2>Що забирають із собою</h2>
+
+                    <p>Після двох днів роботи запитали в учасників: що забираєте з собою?</p>
+
+                    <figure class="article-photo article-photo--portrait" id="sr-photo-8">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczMa2e1QTS-0277w6SfnBCW2ekjlV_ZledFqGGRXkUk1o6u8tks9EJJREMxB9xS0rcYbjoHNUh9ZxFsF7s5WgA_OhzREecwJiyf18AI80bvOjXZyDHEFq8X-QD3_RLlfMLSsc6XhX2p365RXElwvueLy=w1369-h913-s-no-gm?authuser=1" alt="Ілона Ігнатенко (зліва)" loading="lazy">
+                        <figcaption>Ілона Ігнатенко (зліва)</figcaption>
+                    </figure>
+
+                    <div class="article-quote">
+                        <p>«Плануємо розробити політики та розподілити обов'язки між членами організації. Бо зараз у нас все зав'язано на одній людині. А найнеочікуванішим відкриттям стало знайомство з Claude — він дуже полегшить "паперову роботу". Головне, що змінилось у розумінні: важлива не кількість членів команди, а якість».</p>
+                        <cite>— Ілона Ігнатенко, Громадська організація «Молодіжне об'єднання Ми Є»</cite>
+                    </div>
+
+                    <figure class="article-photo article-photo--portrait" id="sr-photo-9">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczNTcU6JBik4GmO61uerYZ4e2djqd6NZzLSzxd7zsefK7iwnqXwO9AJnWqqsjckq8pSS4u6g8c8RWOFbz6Xc_uJcFjTUgc1YywAfl3hGl7DzGgkT4_3PvUWPUGT6l8ItgSWePRC1D2DdmMOX-kst6K9Z=w609-h913-s-no-gm?authuser=1" alt="Тимофій Подольський" loading="lazy">
+                        <figcaption>Тимофій Подольський</figcaption>
+                    </figure>
+
+                    <div class="article-quote">
+                        <p>«Першим впроваджу чітке розділення ролей. А відкриттям стало знайомство з Юлією Царук — і через нього багато нової, корисної інформації. Вона казала: на співбесіді ми продаємо себе. Якщо взяти цю аналогію до команди — продавай себе команді».</p>
+                        <cite>— Тимофій Подольський, Громадська організація «Switch On»</cite>
+                    </div>
+
+                    <p>Тренінг «Спроможні разом» — частина системної роботи ГО «Ліга змін» з посилення молодіжних організацій Сумщини. У 2025 році відбулась конференція стійкості «Синергія молоді Сумщини», що зібрала 40 учасників з 11 організацій і сформувала пропозиції до обласної програми молоді. У 2026 році — продовжуємо: тренінги, мережа і спільна стратегія розвитку молодіжних ГО регіону.</p>
+
+                    <p><strong>Бо спроможна організація — це не та, що має найбільший грант. А та, що має команду, яка витримає більше за ентузіазм.</strong></p>
+
+                </article>
+
+                <div class="article-disclaimer">
+                    <p>Стаття підготовлена у межах Проєкту «Імпульс», що реалізовується <a href="https://www.facebook.com/irf.ukraine" target="_blank" rel="noopener">Міжнародним фондом «Відродження»</a> та <a href="https://www.facebook.com/eef.org.ua" target="_blank" rel="noopener">Фондом Східна Європа</a> за фінансування Норвегії (Norad) та Швеції (Sida). Зміст матеріалу не обов'язково відображає позицію Міжнародного фонду «Відродження», Фонду Східна Європа, Уряду Норвегії та Уряду Швеції.</p>
+                </div>
+
+                <a href="news.html" class="article-back">← Повернутися до новин</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column footer-column--info">
+                    <div class="footer-logo"><span class="logo-text footer-org-name">Ліга змін</span></div>
+                    <div class="footer-org-info">
+                        <h4 class="org-full-name footer-org-legal">ГРОМАДСЬКА ОРГАНІЗАЦІЯ «ЛІГА ЗМІН»</h4>
+                        <div class="org-details">
+                            <p class="footer-edrpou"><strong>ЄДРПОУ:</strong> <span class="footer-edrpou-text">43663887</span></p>
+                            <p class="footer-address"><strong class="footer-address-label">Адреса:</strong> <span class="footer-address-text">40002, Україна, Сумська обл., місто Суми, вулиця Сірожупанної Дивізії, будинок 12/2</span></p>
+                        </div>
+                    </div>
+                    <p class="footer-description">Громадська організація, заснована в 2020 році групою ініціативної молоді. Ми працюємо над розвитком спільнот громадян Сумської області.</p>
+                </div>
+                <div class="footer-column footer-column--nav">
+                    <h4 class="footer-title footer-nav-title">Навігація</h4>
+                    <div class="footer-links">
+                        <a href="index.html#about" class="footer-link">Про нас</a>
+                        <a href="index.html#results" class="footer-link">Результати</a>
+                        <a href="index.html#projects" class="footer-link">Проєкти</a>
+                        <a href="index.html#reports" class="footer-link">Звітність</a>
+                        <a href="index.html#media" class="footer-link">Медіа</a>
+                        <a href="index.html#team" class="footer-link">Команда</a>
+                        <a href="index.html#partners" class="footer-link">Партнери</a>
+                        <a href="index.html#support" class="footer-link">Підтримка</a>
+                        <a href="index.html#contact" class="footer-link">Контакти</a>
+                    </div>
+                </div>
+                <div class="footer-column footer-column--contacts">
+                    <h4 class="footer-title footer-contacts-title">Контакти</h4>
+                    <div class="footer-contacts">
+                        <div class="contact-item"><span class="contact-icon">📧</span><a href="mailto:contact@ligazmin.org.ua" class="contact-link">contact@ligazmin.org.ua</a></div>
+                        <div class="contact-item"><span class="contact-icon">📞</span><a href="tel:+380666107548" class="contact-link">+38 (066) 610-75-48</a></div>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/league.of.changes" target="_blank" class="social-link" aria-label="Facebook"></a>
+                        <a href="https://www.instagram.com/league.of.changes/" target="_blank" class="social-link" aria-label="Instagram"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="project-disclaimer">
+                    <p class="disclaimer-text">Сайт розроблений у межах Проєкту «Імпульс», що реалізовується Міжнародним фондом «Відродження» та Фондом Східна Європа за фінансування Норвегії (Norad) та Швеції (Sida). Зміст матеріалу не обов'язково відображає позицію Міжнародного фонду «Відродження», Фонду Східна Європа, Уряду Норвегії та Уряду Швеції.</p>
+                </div>
+                <p class="footer-copy">© 2025 Громадська організація «Ліга змін». Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>

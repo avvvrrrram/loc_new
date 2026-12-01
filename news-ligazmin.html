@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ліга змін — спільнота, до якої хочеться повертатися</title>
+    <meta name="description" content="Стаття про шість років роботи Громадської організації «Ліга змін» — від кімнати в Суспільне.Суми до організації з 17 представників.">
+    <meta name="referrer" content="no-referrer">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/pw/AP1GczNCdzN_euF83_qtjtAJOZNARAUXX42v7X5Gqz4SiIEoUgbuVplvFQFgFrdgwkxq_Znu3UDrIu0VLB67nTY5yXyAqYDY-0KBte6apLDtparzuPpZH6V1kdNRAaFWfNzyKeVAVpxJfs9OzItIrSFgtknL=w624-h652-s-no-gm?authuser=1">
+    <style>
+        /* ── Стилі, специфічні для сторінки новин ── */
+
+        .article-page {
+            padding-top: 100px;
+            padding-bottom: 80px;
+            background: #f8f7fc;
+            min-height: 100vh;
+        }
+
+        /* Хлібні крихти */
+        .breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 32px;
+            font-size: 0.875rem;
+            color: #888;
+        }
+
+        .breadcrumb a {
+            color: #6915C3;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .breadcrumb a:hover {
+            color: #431180;
+        }
+
+        .breadcrumb-sep {
+            color: #ccc;
+        }
+
+        /* Обгортка статті */
+        .article-wrapper {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        /* Мета-інформація зверху */
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+
+        .article-category {
+            display: inline-block;
+            background: linear-gradient(135deg, #6915C3, #9B4DCA);
+            color: #fff;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 4px 14px;
+            border-radius: 20px;
+        }
+
+        .article-date {
+            font-size: 0.875rem;
+            color: #999;
+        }
+
+        /* Заголовок статті */
+        .article-title {
+            font-size: clamp(1.75rem, 4vw, 2.6rem);
+            font-weight: 800;
+            line-height: 1.25;
+            color: #1a1a2e;
+            margin-bottom: 16px;
+        }
+
+        .article-lead {
+            font-size: 1.1rem;
+            line-height: 1.75;
+            color: #555;
+            margin-bottom: 40px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid rgba(105, 21, 195, 0.12);
+        }
+
+        /* Тіло статті */
+        .article-body {
+            font-size: 1rem;
+            line-height: 1.85;
+            color: #333;
+        }
+
+        .article-body p {
+            margin-bottom: 22px;
+        }
+
+        /* Підзаголовки всередині статті */
+        .article-body h2 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #1a1a2e;
+            margin: 48px 0 16px;
+            padding-left: 16px;
+            border-left: 4px solid #6915C3;
+        }
+
+        /* Заглушка для фото */
+        .article-photo {
+            margin: 36px 0;
+            border-radius: 16px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #ede8f7, #f3effc);
+            border: 1px solid rgba(105, 21, 195, 0.1);
+        }
+
+        .article-photo img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 16px 16px 0 0;
+        }
+
+        .article-photo img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 16px 16px 0 0;
+            object-fit: cover;
+        }
+
+        /* Якщо фото ще немає — показуємо заглушку */
+        .article-photo-placeholder {
+            width: 100%;
+            height: 340px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            color: #9B4DCA;
+            background: linear-gradient(135deg, #ede8f7, #f3effc);
+        }
+
+        .article-photo-placeholder svg {
+            opacity: 0.4;
+        }
+
+        .article-photo-placeholder span {
+            font-size: 0.85rem;
+            font-weight: 500;
+            opacity: 0.6;
+        }
+
+        .article-photo figcaption {
+            font-size: 0.8rem;
+            color: #888;
+            text-align: center;
+            padding: 10px 20px 14px;
+            font-style: italic;
+        }
+
+        /* Цитата */
+        .article-quote {
+            margin: 36px 0;
+            padding: 28px 32px;
+            background: linear-gradient(135deg, rgba(105, 21, 195, 0.05), rgba(155, 77, 202, 0.05));
+            border-left: 4px solid #6915C3;
+            border-radius: 0 16px 16px 0;
+        }
+
+        .article-quote p {
+            font-size: 1.05rem;
+            line-height: 1.75;
+            color: #333;
+            font-style: italic;
+            margin-bottom: 12px;
+        }
+
+        .article-quote p:last-child {
+            margin-bottom: 0;
+        }
+
+        .article-quote cite {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: #6915C3;
+            font-style: normal;
+        }
+
+        /* Блок засновників */
+        .founders-list {
+            margin: 32px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .founder-item {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 8px;
+            padding: 14px 20px;
+            background: #fff;
+            border-radius: 12px;
+            border: 1px solid rgba(105, 21, 195, 0.1);
+            box-shadow: 0 2px 8px rgba(105, 21, 195, 0.05);
+        }
+
+        .founder-name {
+            font-weight: 700;
+            color: #1a1a2e;
+            font-size: 0.95rem;
+        }
+
+        .founder-note {
+            font-size: 0.875rem;
+            color: #666;
+            margin-top: 2px;
+        }
+
+        .founder-role {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #6915C3;
+            background: rgba(105, 21, 195, 0.08);
+            padding: 3px 10px;
+            border-radius: 20px;
+            align-self: start;
+            white-space: nowrap;
+        }
+
+        /* Дисклеймер */
+        .article-disclaimer {
+            margin-top: 48px;
+            padding: 20px 24px;
+            background: rgba(105, 21, 195, 0.04);
+            border: 1px solid rgba(105, 21, 195, 0.15);
+            border-radius: 12px;
+            font-size: 0.82rem;
+            line-height: 1.7;
+            color: #777;
+        }
+
+        .article-disclaimer p {
+            margin: 0;
+        }
+
+        .article-disclaimer a {
+            color: #6915C3;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .article-disclaimer a:hover {
+            color: #431180;
+        }
+
+        /* Кнопка "назад до новин" внизу */
+        .article-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 48px;
+            color: #6915C3;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: gap 0.2s;
+        }
+
+        .article-back:hover {
+            gap: 12px;
+        }
+
+        /* Адаптив */
+        @media (max-width: 768px) {
+            .article-page {
+                padding-top: 88px;
+            }
+
+            .article-photo-placeholder {
+                height: 220px;
+            }
+
+            .article-quote {
+                padding: 20px 20px;
+            }
+
+            .founder-item {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Custom Cursor -->
+
+    <!-- Language Switch -->
+
+
+    <!-- Navigation -->
+    <!-- ШАПКА -->
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a class="site-logo" href="index.html">
+                <img src="https://lh3.googleusercontent.com/pw/AP1GczNG9JJAtjeioZ8vLbUIWo9zo6OaYbaUqy2ZLL0UcCcOUyak7zHyXCZoG4Ji5xS2P8ZuiIETEBWF2V1VC7CipghxVIrPvO133kp0J-Mz0gGQB_Hg9kLZquQnNN5bOo9VnvApxtLEyRpZNDfEGeSOge8_=w1560-h359-s-no-gm?authuser=1" alt="Ліга змін — на головну">
+            </a>
+            <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+                <ul class="site-nav__list">
+                    <li class="site-nav__item">
+                        <button class="site-nav__link" type="button" data-submenu-toggle aria-expanded="false">Про нас</button>
+                        <ul class="submenu">
+                            <li><a href="index.html#team">Команда</a></li>
+                            <li><a href="index.html#structure">Структура</a></li>
+                            <li class="submenu__item">
+                                <button type="button" data-submenu-toggle aria-expanded="false">Документи <span class="submenu__toggle-arrow" aria-hidden="true">›</span></button>
+                                <ul class="submenu submenu--side">
+                                    <li><a href="reports.html">Звітність</a></li>
+                                    <li><a href="strategy.html">Стратегія</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="partners.html">Партнери</a></li>
+                        </ul>
+                    </li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="news.html" aria-current="page">Новини</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="projects.html">Проєкти</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="index.html#results">Результати</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="support.html">Підтримка</a></li>
+                </ul>
+            </nav>
+            <div class="lang-switch">
+                <a class="is-active" href="news-ligazmin.html" aria-current="true">УКР</a>
+                <a href="index-en.html" hreflang="en" lang="en">ENG</a>
+            </div>
+            <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Article Page -->
+    <main class="article-page">
+        <div class="container">
+
+            <!-- Хлібні крихти -->
+            <nav class="breadcrumb" aria-label="Навігація по сайту">
+                <a href="index.html" class="breadcrumb-home">Головна</a>
+                <span class="breadcrumb-sep">›</span>
+                <a href="news.html" class="breadcrumb-news-link">Новини</a>
+                <span class="breadcrumb-sep">›</span>
+                <span class="breadcrumb-current">Ліга змін — спільнота, до якої хочеться повертатися</span>
+            </nav>
+
+            <div class="article-wrapper">
+
+                <!-- Мета -->
+                <div class="article-meta">
+                    <span class="article-category" id="article-category">Про організацію</span>
+                    <span class="article-date" id="article-date">Червень 2026</span>
+                </div>
+
+                <!-- Заголовок -->
+                <h1 class="article-title" id="article-title">
+                    Ліга змін — спільнота, до якої хочеться повертатися
+                </h1>
+
+                <!-- Лід -->
+                <p class="article-lead" id="article-lead">
+                    Шість років тому семеро молодих людей зібралися в кімнаті Суспільне.Суми і намалювали логотип нашвидкуруч. Сьогодні Ліга змін — це організація з 17 представників, власною стратегією і впевненістю у тому, навіщо вона існує.
+                </p>
+
+                <!-- Тіло статті -->
+                <article class="article-body" id="article-body">
+
+                    <p>Усе почалося з кімнати в приміщенні Суспільне.Суми. Сім молодих людей, заряджених після обласного етапу програми «Державотворець» 2019 року. Один вчився на медика. Інший мріяв про власну справу. Хтось був майстром візуалів, хтось — готовий підтримати будь-яке починання колег. Були ті, хто хотів створити щось своє, і ті, хто просто хотів бути частиною чогось більшого. Один із них згодом піде в Нацгвардію. Але того вечора всі сім були разом — і хтось приніс концепт логотипу, накреслений нашвидкуруч, але вже зі змістом: щось нове, свіже, з нотками наукової фантастики і космічної теми.</p>
+
+                    <p>Спочатку називалися Товариством змін — але через помилку при реєстрації назву довелося міняти. Ліга. Теж про об'єднання. Теж про зміни. Логотип залишився незмінним.</p>
+
+                    <!-- ФОТО 1: логотип організації -->
+                    <figure class="article-photo" id="photo-1">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczPN88rERBLAAJxByBbJYvSH30zVE-WnIJBHw_QuArp3RMZ07Xffao7KJfmf4cFUdv3TYa7lipKO8LRIo3DkHOfvntjlmI8xrVrVw7mJ8hpsn9N4MYxYmV15Fb_Xw-A36SYCkPBBRuA-MxYjCdu_7EgR=w1131-h336-s-no-gm?authuser=1" alt="Логотип Громадської організації «Ліга змін»" loading="lazy">
+                        <figcaption>Логотип Громадської організації «Ліга змін»</figcaption>
+                    </figure>
+
+                    <div class="article-quote">
+                        <p>«Нині важко згадати, як з'явилась ідея назви. Точно ми хотіли бути про зміни. Молоді подобається ідея змінити "старе" — і це десь було логічним. Я чітко пам'ятаю сцену, коли наш Сергій Дубіна приніс концепт логотипу. Це було в приміщенні Суспільне.Суми, де тоді проводились зустрічі Клубу ораторсько-мистецьких актів ",", який ми відновили минулого року. З тих часів логотип є незмінним».</p>
+                        <cite>— Максим Бондаренко, співзасновник і Голова організації</cite>
+                    </div>
+
+                    <p>Коли організація починала — усі були студентами. Як і будь-які початківці, буйно мріяли. Першою подією стала Школа змін — всеукраїнського рівня, зі спікерами з різних куточків країни, народними депутатами, експертами. Команда була натхненна форматом «Державотворця» і хотіла, щоб це продовжувалося. Паралельно шукала себе в новому для них секторі.</p>
+
+                    <p>З того часу змінювалося багато — формати заходів, напрямки роботи, структура, статут. Але незмінними залишилися дві речі: географія та аудиторія. Сумщина. І молодь, яка заслуговує на альтернативу — більше шансів для розвитку і пошуку себе. Не просто як людей, а як повноцінних громадян, які можуть і хочуть впливати.</p>
+
+                    <!-- ФОТО 2: Форум "Про молодь", 2024 -->
+                    <figure class="article-photo" id="photo-2">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczOPid_kDXal2UTlCWpGnCwQ-VvgrwVHqVtqnW4yxTQ47RjjzujLJkYuK14yB_FalNsaJB6msiAXOtCLyFffLg9fwFOjC5U9V60wPrSMcQ9F6DAp6zQmjMLwOM4ryb2tS3rdMn2GljQcsfwByHgJlGA_=w1369-h913-s-no-gm?authuser=1" alt="Форум «Про молодь», 2024 рік" loading="lazy">
+                        <figcaption>Форум «Про молодь», 2024 рік</figcaption>
+                    </figure>
+
+                    <p>До початку повномасштабного вторгнення Сумщина не була розвиненим регіоном у контексті молодіжної політики. Були окремі ключові активісти — і, на жаль, не всі продовжили діяльність після 24 лютого 2022 року. Левова частка роботи Ліги змін як організації почалася саме тоді — в умовах, які з того часу не стали простішими.</p>
+
+                    <p>Прикордонний регіон. Постійні обстріли, руйнування будинків, загроза повторного вторгнення. І на цьому фоні — все більша привабливість закордонної міграції для молоді. Ті, хто залишаються, часто не бачать можливостей впливати на щось у своїй громаді. Довіра до інституцій — низька. Безпечних просторів, де можна зібратися і діяти — мало.</p>
+
+                    <!-- ФОТО 3: Стратегічна сесія 2026 -->
+                    <figure class="article-photo" id="photo-3">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczOL0QP1PZC2LHVY2aLKJ4hVrwmRW7__G-HG-AjXkxS-l_O4GSLJe-QetrsVWPl7dviYQOtbH8K8q_SNd8DSQrkuHQUkVErZ2ZAT_GTRiDuJcUZE7h5e_E98PQmNDIOMTFt4thpBf7PaiwCuuQpa7263=w1369-h913-s-no-gm?authuser=1" alt="Стратегічна сесія ГО «Ліга змін», 2026 рік" loading="lazy">
+                        <figcaption>Стратегічна сесія Громадської організації «Ліга змін», 2026 рік</figcaption>
+                    </figure>
+
+                    <p>Але є й унікальна річ — спадковість молодіжного руху. Від Революції на траві, яка стала підґрунтям Помаранчевої революції, до діяльності сучасних молодіжних організацій. Це спільний контекст і бажання наслідувати ці традиції.</p>
+
+                    <p>У таких умовах діяльність громадських організацій є критичною. Не як івент-агенцій, а як зберігачів цієї культурної пам'яті і тих, хто реагує на виклики, з якими стикаються молоді люди щодня. Ми працюємо за принципом «рівний рівному»: ми — молоді люди, які допомагають молоді. Бо ми були і є такими, як вони.</p>
+
+                    <p>Саме з таким контекстом шість років тому з'явилася Ліга змін — з переконанням, що молодь здатна брати відповідальність за розвиток своїх громад. Потрібно лише створити середовище, де це стає можливим. Сьогодні Ліга змін працює за п'ятьма напрямками — і кожен відповідає на конкретну потребу молоді.</p>
+
+                    <h2>П'ять напрямків роботи</h2>
+
+                    <p><strong>Молодіжне лідерство через неформальну освіту.</strong> Навчальні програми, воркшопи, менторство — від ідеї до реалізації власного проєкту. Симуляційна гра «Крок до влади», де молодь моделює процеси взаємодії з владою. Клуб ораторсько-мистецьких актів «,» (КОМА), де підлітки вчаться говорити і слухати. Програма «Сила учнівського самоврядування Сумщини», яка охопила 70 школярів із 5 подіями у 2025 році.</p>
+
+                    <!-- ФОТО 4: Симуляційна гра "Крок до влади" -->
+                    <figure class="article-photo" id="photo-4">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczP8pXo3Ep5jaAQnI4tF1ApASJTumeQglFi6FjIggXqCtoCGJQbuxdCSC7Ygv5pm790SgJvMPFGvqrgO6Xc6bUBWwPI2vpkilkKlIE-qR4wH8cNIY753wgBqYM8KaxeQFLyLF_Fvzl94IITtKp2PoXXm=w1369-h913-s-no-gm?authuser=1" alt="Симуляційна гра «Крок до влади», 2024 рік" loading="lazy">
+                        <figcaption>Симуляційна гра «Крок до влади», 2024 рік</figcaption>
+                    </figure>
+
+                    <p><strong>Адвокація інтересів молоді.</strong> У межах проєкту «Молодіжний план відновлення Сумщини» провели 10 зустрічей у громадах Сумщини, сформували 12 пропозицій до планів відновлення чотирьох громад — Сум, Ромен, Буринь та Конотопа — і подали їх до Сумської ОДА. Рівень знань учасників про інструменти відновлення піднявся з 2.3 до 9.7 з 10.</p>
+
+                    <!-- ФОТО 5: Молодіжний план відновлення -->
+                    <figure class="article-photo" id="photo-5">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczPqzMcLjm4spKAgw7v6wx4WtCD52LYOfybhOwV4itIrW-whifLRh1Q0tdvPSQSPwvmYeKu7-bE3gqdZLfNjol8qO3X2LAj9I6u-u-BYw7uEewgAq3zzwFBcNv5UGzhPRxa1x6vInZd_qYnnxQkx08sU=w1369-h913-s-no-gm?authuser=1" alt="Молодіжний план відновлення Сумщини, 2025 рік" loading="lazy">
+                        <figcaption>Молодіжний план відновлення Сумщини, 2025 рік</figcaption>
+                    </figure>
+
+                    <p><strong>Створення та підсилення молодіжних спільнот.</strong> Дорожня карта взаємодії з молодіжними ГО Сумщини, зустрічі мережі «Молодь Сумщини тут!», де 7 організацій об'єдналися для спільних дій. Конференція стійкості «Синергія молоді Сумщини» зібрала 40 учасників і сформувала пропозиції до обласної програми молоді.</p>
+
+                    <!-- ФОТО 6: Конференція стійкості -->
+                    <figure class="article-photo" id="photo-6">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczOi120Lprguk0CD5MBOyvIGHYIwuTUb1NI3hGXM0fKUxCPD9PTG0R-HFIlNqQB7o7GRwynr1l8llyAsgSWq4_-s0zY2Xx2TslGGcHhE_quF6gDjcK3yoIKn1CbiBi0CUlOLat8SBB-X_ODzbmUc9yS3=w1369-h913-s-no-gm?authuser=1" alt="Конференція стійкості «Синергія молоді Сумщини», 2025 рік" loading="lazy">
+                        <figcaption>Конференція стійкості «Синергія молоді Сумщини», 2025 рік</figcaption>
+                    </figure>
+
+                    <p><strong>Зайнятість та економічна стійкість молоді</strong> — новий напрямок із початку 2026 року. Youth Business Lab, профорієнтаційні майстерні, партнерство з ГО «4Business» для розвитку молодіжного підприємництва.</p>
+
+                    <!-- ФОТО 7: Конференція стійкості (групове фото) -->
+                    <p><strong>Організаційний розвиток.</strong> Ліга змін інвестує не лише в молодь, а й у себе. У 2025 році: оновлений статут, стратегія на 3 роки, HR-політика, процедури управління ризиками, брендбук, комунікаційна стратегія, власний сайт. Подано 16 грантових заявок, 3 з яких підтримані. Залучено 11 бізнес-партнерів. Загальне фінансування за 2025 рік — понад 2,7 млн грн.</p>
+
+                    <!-- ФОТО 8: Квест-кімната "Вердикт" -->
+                    <figure class="article-photo" id="photo-8">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczPUs1sWkNlSGD2ARg6DsW2lRerJGCkiUuJeJRA_IJv4r1i0-h7PtH4wxiiqsw8X7toUOJy8Z17eM5vQI-OM5tj8OWtRZh8JIo3zJHq6mfKVaWsBKFXIEYwQ3u3Ei4ifPkaC4g2Ui0FWih-dEw69xDp0=w1369-h913-s-no-gm?authuser=1" alt="Квест-кімната «Вердикт», 2026 рік" loading="lazy">
+                        <figcaption>Квест-кімната «Вердикт», 2026 рік</figcaption>
+                    </figure>
+
+                    <p>Але вся ця діяльність — не про звіти і формальність. Вона про людей. Про справжні живі історії, які змінюють життя.</p>
+
+                    <h2>Історія Поліни</h2>
+
+                    <!-- ФОТО 9: Стратегічна сесія (аудиторія) -->
+                    <figure class="article-photo" id="photo-9">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczM734zK_tTe2kiPXdloBW9_wyaih7FJTIeNOCJWZIJQKH54hEjEQuDbKO4yGzvhdsfRHrDPOYzF2BK6p436JRv8hXmeoTDjvNB9mrtyWY_8-7EAfyBlip69MliXZgajW8KHNHpGZ62I5SAsrlWsaoOJ=w1369-h913-s-no-gm?authuser=1" alt="Стратегічна сесія ГО «Ліга змін», 2026 рік" loading="lazy">
+                        <figcaption>Стратегічна сесія Громадської організації «Ліга змін», 2026 рік</figcaption>
+                    </figure>
+
+                    <p>Такі, як історія Поліни Лабунець — 17-річної дівчини, яка не злякалася взяти відповідальність і знайшла нові сенси в Лізі змін.</p>
+
+                    <!-- ФОТО 10: Поліна Лабунець -->
+                    <figure class="article-photo" id="photo-10">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczMmkjik0vCDWYOItil_P-Lky0EHBqjEW3W-OpUzTLMsfFj_rQLFqb5Y_SLMJeC0ecWnmZEowo5E5JvVlQ39B4HVjEp1msB_okUj3niSBiCRvoalBFXd4inpkA421z2uvWiQtYFEzFoE4bV92fVaVxHH=w1369-h913-s-no-gm?authuser=1" alt="Поліна Лабунець" loading="lazy">
+                        <figcaption>Поліна Лабунець</figcaption>
+                    </figure>
+
+                    <div class="article-quote">
+                        <p>«Я прийшла на перший захід Ліги змін чисто тому, що наш ментор Денис агітував. Клялася, що це буде перша і остання активність. Я не знала, що таке адвокація, молодіжна рада. Взагалі нуль.</p>
+                        <p>А потім мені дали документ на сто сторінок перед заходом — і він читався. Це було цікаво. Мені сподобалось, що це не просто лекції по папірцях. Ти можеш пощупати свій вплив, відчути, що ти щось зробила реально серйозне.</p>
+                        <p>Я писала грант, не знаючи, що це таке. Координувала проєкт. Телефонувала учасникам, хоча дуже боялася. А коли мені на стратегічній сесії оголосили про членство — я плакала в готелі від щастя. Бо зрозуміла: у мене тепер є коло підтримки, і я виросла вище, ніж очікувала від себе.</p>
+                        <p>Мені 17, і я керую відділом в організації, про яку рік тому навіть не чула. Цей досвід не здобути більше ніде».</p>
+                        <cite>— Поліна Лабунець, керівниця Відділу програмного розвитку та залучення ресурсів</cite>
+                    </div>
+
+                    <p>Сьогодні Поліна — керівниця Відділу програмного розвитку та залучення ресурсів ГО «Ліга змін». Вона координувала проєкт «Профорієнтаційна майстерня» від написання заявки до подання звітності. Їй 17 років.</p>
+
+                    <h2>Команда і цінності</h2>
+
+                    <p>Нині Ліга змін — це 17 молодих людей: 10 членів організації, 3 штатних працівники та волонтери, які щодня долучаються до роботи. Четверо з тих, хто був у тій кімнаті в Суспільне.Суми шість років тому — Максим Бондаренко, Денис Логвиненко, Сергій Дубіна, Ірина Кузіна — досі в організації. Решта прийшли пізніше, частина — з числа колишніх учасників програм.</p>
+
+                    <!-- ФОТО 11: Фотосесія 2026 -->
+                    <figure class="article-photo" id="photo-11">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczMTapp445hCK65ZqrauBX8wzTOwyCY84miwDS7FULTsBfdKa4Sn-vK_s3r7Jf8mwq7LayZEVVyjixKij14mEo9B2b_mSjLMWh6HvEH6LmW22izi4xMmZnlr8jIA5MQPOvCDox5Gr7b01s6U4Af3eexN=w1369-h913-s-no-gm?authuser=1" alt="Фотосесія ГО «Ліга змін», 2026 рік" loading="lazy">
+                        <figcaption>Фотосесія Громадської організації «Ліга змін», 2026 рік</figcaption>
+                    </figure>
+
+                    <p>Команду об'єднують три цінності. <strong>Безпека</strong> — середовище, де можна наважуватися діяти, помилятися і зростати без страху осуду. <strong>Визнання</strong> — віра в те, що кожна людина має цінність і заслуговує бути поміченою. <strong>Свобода</strong> — не просто право вибору, а найважливіша умова справжньої відповідальності: лише той, хто вільний у своїх рішеннях, здатний по-справжньому відповідати за їхні наслідки.</p>
+
+                    <h2>Партнери, які повірили</h2>
+
+                    <p>Жодна з цих історій не була б можливою без партнерів, які повірили в молодіжну організацію із Сумщини. Завдяки підтримці Міжнародного фонду «Відродження» та Фонду Східна Європа Ліга змін проходить шлях інституційного розвитку — від організації зі застарілими внутрішніми документами до структури зі стратегією, HR-політикою, процедурами управління ризиками та власним сайтом.</p>
+
+                    <p>Razom for Ukraine підтримали комунікаційну розбудову: 10 відеороликів, нові рубрики, зростання аудиторії на 15%. GIZ — дослідження питань відновлення молодими людьми. ІСАР Єднання — візійне планування діяльності. Окремо — 11 бізнес-партнерів, залучених у 2025 році, серед яких кав'ярня «Кавуська» як приклад надійного партнерства громадського сектору та бізнесу.</p>
+
+                    <h2>Бачення на майбутнє</h2>
+
+                    <p>Місія Ліги змін — формувати свідоме та відповідальне суспільство через реалізацію потенціалу молоді. Не абстрактно, а конкретно: щоб молоді люди переставали бути пасивними спостерігачами і ставали активними творцями змін.</p>
+
+                    <p>Бачення на найближчі роки амбітне. У 2026 — молодіжний бізнес-курс, програми стажування, дослідження потреб молоді Сумщини, масштабування профорієнтаційних майстерень, зустрічі у межах Клубу ораторсько-мистецьких актів ",", перша адвокаційна кампанія з пропозиціями до обласної програми, створення програми розвитку молоді в громадах. У 2027 — розширення мережі ГО, курс із підприємництва, працевлаштування молодих людей, масштабування адвокації. До 2028 — соціальне підприємство Ліги змін, хакатони з бізнес-кейсами, 70% команди на оплачуваних позиціях.</p>
+
+                    <div class="article-quote">
+                        <p>«Кожен наш напрямок починався з віри. Віри в те, що ми можемо принести користь, віри в те, що ми зможемо створити додаткову цінність, та віри в людей, які з нами на Сумщині.</p>
+                        <p>Для нас зараз надважливо зберегти життєздатність нашого регіону, де війна щодня випробовує нашу здатність лишатися. Через п'ять років ми бачимо Сумщину, де випускник школи не питає себе, куди виїхати, а думає, до якої з молодіжних ініціатив долучитися».</p>
+                        <cite>— Денис Логвиненко, Голова Правління ГО «Ліга змін»</cite>
+                    </div>
+
+                    <h2>Засновники</h2>
+
+                    <!-- ФОТО 12: Стратегічна сесія (групове обіймання) -->
+                    <figure class="article-photo" id="photo-12">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczOpRcpUT1SVPLagb9x-71dB-d4VVlkWrs9BpHrzLOEPW-6wVgYO3iIXjqt0C2mkcZ3rSyOHvuffyZvYGt_Xpv1VhmPrDIuVkFeJOd3fe1FpOvyy3qj6BQlwBxIzxG-DgzMu2fq2s5EFQDrTzIHCGsod=w1369-h913-s-no-gm?authuser=1" alt="Стратегічна сесія ГО «Ліга змін», 2026 рік" loading="lazy">
+                        <figcaption>Стратегічна сесія Громадської організації «Ліга змін», 2026 рік</figcaption>
+                    </figure>
+
+                    <p>І це не стало б можливим без рішучості засновників організації:</p>
+
+                    <div class="founders-list">
+                        <div class="founder-item">
+                            <div>
+                                <div class="founder-name">Максим Бондаренко</div>
+                                <div class="founder-note">Хотів бути частиною чогось більшого. Створив це «більше» сам.</div>
+                            </div>
+                            <span class="founder-role">Голова організації</span>
+                        </div>
+                        <div class="founder-item">
+                            <div>
+                                <div class="founder-name">Денис Логвиненко</div>
+                                <div class="founder-note">Хотів створити щось своє. Створив — і досі будує.</div>
+                            </div>
+                            <span class="founder-role">Голова Правління</span>
+                        </div>
+                        <div class="founder-item">
+                            <div>
+                                <div class="founder-name">Олександр Тесленко</div>
+                                <div class="founder-note">Після заснування Ліги пішов у Нацгвардію. Доводить, що відповідальність за країну має різні форми.</div>
+                            </div>
+                        </div>
+                        <div class="founder-item">
+                            <div>
+                                <div class="founder-name">Владислав Кущ</div>
+                                <div class="founder-note">Мріяв про власну справу та бізнес. Підприємницький дух, із яким починалась організація.</div>
+                            </div>
+                        </div>
+                        <div class="founder-item">
+                            <div>
+                                <div class="founder-name">Сергій Дубіна</div>
+                                <div class="founder-note">Майстер візуалів. Той, хто приніс логотип у кімнату Суспільного. Логотип досі з нами.</div>
+                            </div>
+                        </div>
+                        <div class="founder-item">
+                            <div>
+                                <div class="founder-name">Ірина Кузіна</div>
+                                <div class="founder-note">Готова була підтримати починання колег з першого дня. І підтримує досі.</div>
+                            </div>
+                        </div>
+                        <div class="founder-item">
+                            <div>
+                                <div class="founder-name">Владислав Шуба</div>
+                                <div class="founder-note">Вчився на медика, але знайшов покликання в громадському секторі.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ФОТО 13: Відновлення не на часі -->
+                    <figure class="article-photo" id="photo-13">
+                        <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczO40y5zNq6Yi5lgSRPoZO6TvQdDShpJxvtDo6wo3l19Vw-syS-M3wW5s5Sqzylw83HszyRjAtTTefzwKAiqQbyKkfGnEK5hQj8zx9RbEHDqipZg_d5k2VOmbk6fy0YnjZYhnXr4DDQjPUQhWANuS4LZ=w1369-h913-s-no-gm?authuser=1" alt="Відновлення не на часі, 2024 рік" loading="lazy">
+                        <figcaption>Відновлення не на часі, 2024 рік</figcaption>
+                    </figure>
+
+                    <p>Шість років тому десяток молодих людей обговорювали логотип у кімнаті Суспільне.Суми. Сьогодні Ліга змін — це організація з 17 представників, яка чітко розуміє, куди рухається, має внутрішні політики та процедури і тримає високий рівень якості активностей та проєктів для молоді Сумщини — не втрачаючи запал, з яким усе починалось.</p>
+
+                    <p>Люди змінюються. Хтось іде. Але організації живуть, допоки живе ідея. А ідея Ліги змін — творити зміни. Змінювати суспільство на краще. І горіти вірою в оточуючих та власну справу.</p>
+
+                    <p>Десь на Сумщині хтось вперше чує про Лігу змін. Можливо, клянеться, що це буде перша і остання активність — як колись Поліна. Це і є Ліга змін.</p>
+
+                </article>
+
+                <!-- Дисклеймер -->
+                <div class="article-disclaimer">
+                    <p>Стаття підготовлена у межах Проєкту «Імпульс», що реалізовується <a href="https://www.facebook.com/irf.ukraine" target="_blank" rel="noopener">Міжнародним фондом «Відродження»</a> та <a href="https://www.facebook.com/eef.org.ua" target="_blank" rel="noopener">Фондом Східна Європа</a> за фінансування Норвегії (Norad) та Швеції (Sida). Зміст матеріалу не обов'язково відображає позицію Міжнародного фонду «Відродження», Фонду Східна Європа, Уряду Норвегії та Уряду Швеції.</p>
+                </div>
+
+                <a href="news.html" class="article-back">
+                    ← Повернутися на головну
+                </a>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (повна копія з index.html) -->
+    <!-- ПІДВАЛ -->
+    <footer class="site-footer" id="contact">
+        <div class="container">
+            <div class="site-footer__grid">
+                <div class="site-footer__info">
+                    <img class="site-footer__logo" src="https://lh3.googleusercontent.com/pw/AP1GczNG9JJAtjeioZ8vLbUIWo9zo6OaYbaUqy2ZLL0UcCcOUyak7zHyXCZoG4Ji5xS2P8ZuiIETEBWF2V1VC7CipghxVIrPvO133kp0J-Mz0gGQB_Hg9kLZquQnNN5bOo9VnvApxtLEyRpZNDfEGeSOge8_=w1560-h359-s-no-gm?authuser=1" alt="Ліга змін">
+                    <p class="site-footer__org">ГРОМАДСЬКА ОРГАНІЗАЦІЯ “ЛІГА ЗМІН”</p>
+                    <p><strong>ЄДРПОУ:</strong> 43663887</p>
+                    <p><strong>Адреса:</strong> 40002, Україна, Сумська обл., місто Суми, вулиця Сірожупанної Дивізії, будинок 12/2</p>
+                    <p>Громадська організація, заснована в 2020 році групою ініціативної молоді. Ми працюємо над розвитком спільнот громадян Сумської області.</p>
+                </div>
+                <div>
+                    <h4>Навігація</h4>
+                    <ul class="site-footer__links">
+                        <li><a href="index.html#about">Про нас</a></li>
+                        <li><a href="news.html">Новини</a></li>
+                        <li><a href="projects.html">Проєкти</a></li>
+                        <li><a href="index.html#results">Результати</a></li>
+                        <li><a href="support.html">Підтримка</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Контакти</h4>
+                    <ul class="site-footer__contacts">
+                        <li><a href="mailto:contact@ligazmin.org.ua">contact@ligazmin.org.ua</a></li>
+                        <li><a href="tel:+380666107548">+380666107548</a></li>
+                    </ul>
+                    <div class="socials">
+                        <a href="https://www.instagram.com/league.of.changes/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8a3.1 3.1 0 1 0 0-6.2 3.1 3.1 0 0 0 0 6.2zm5.1-9.4a1.1 1.1 0 1 1 0 2.3 1.1 1.1 0 0 1 0-2.3z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/league.of.changes" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <p class="site-footer__disclaimer">Сайт розроблений у межах Проєкту «Імпульс», що реалізовується Міжнародним фондом «Відродження» та Фондом Східна Європа за фінансування Норвегії (Norad) та Швеції (Sida). Зміст матеріалу не обов'язково відображає позицію Міжнародного фонду «Відродження», Фонду Східна Європа, Уряду Норвегії та Уряду Швеції.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

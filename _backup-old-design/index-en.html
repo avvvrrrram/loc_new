@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>League of Change</title>
+    <meta name="description" content="NGO League of Change works on youth development to build a conscious and democratic society">
+    <link rel="alternate" hreflang="uk" href="index.html">
+    <link rel="alternate" hreflang="en" href="index-en.html">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/pw/AP1GczNCdzN_euF83_qtjtAJOZNARAUXX42v7X5Gqz4SiIEoUgbuVplvFQFgFrdgwkxq_Znu3UDrIu0VLB67nTY5yXyAqYDY-0KBte6apLDtparzuPpZH6V1kdNRAaFWfNzyKeVAVpxJfs9OzItIrSFgtknL=w624-h652-s-no-gm?authuser=1">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Welcome Popup -->
+    <div id="welcomePopup" class="welcome-popup hidden">
+        <div class="popup-content">
+            <button class="popup-close" aria-label="Close">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="popup-message">
+                <lottie-player src="https://lottie.host/4f7ad6f0-c2d2-4c47-9b63-3b5d8f8c2e1a/VsBT6UiYUF.json" background="transparent" speed="1" style="width: 50px; height: 50px; display: inline-block; vertical-align: middle; margin-right: 10px;" loop autoplay></lottie-player>
+                Welcome to the League of Change website! Thank you for visiting us.
+            </div>
+        </div>
+    </div>
+
+    <!-- Support Thank You Popup -->
+    <div id="thankYouPopup" class="thank-you-popup hidden">
+        <div class="thank-you-content">
+            <span class="thank-you-emoji">💚</span>
+            <p class="thank-you-message">Thank you for your support!</p>
+        </div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-spinner">
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+        </div>
+        <p class="loading-text">Loading...</p>
+    </div>
+
+    <!-- Language Switch -->
+    <div class="language-switch">
+        <a class="lang-btn" href="index.html" hreflang="uk">УКР</a>
+        <a class="lang-btn active" href="index-en.html" hreflang="en" aria-current="page">ENG</a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <img src="https://lh3.googleusercontent.com/pw/AP1GczNG9JJAtjeioZ8vLbUIWo9zo6OaYbaUqy2ZLL0UcCcOUyak7zHyXCZoG4Ji5xS2P8ZuiIETEBWF2V1VC7CipghxVIrPvO133kp0J-Mz0gGQB_Hg9kLZquQnNN5bOo9VnvApxtLEyRpZNDfEGeSOge8_=w1560-h359-s-no-gm?authuser=1"
+                         alt="League of Change"
+                         class="logo-navbar">
+                </div>
+
+                <div class="nav-links">
+                    <a href="#about" class="nav-link">About us</a>
+                    <a href="news.html" class="nav-link" data-key="news">News</a>
+                    <a href="#results" class="nav-link">Results</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#reports" class="nav-link">Reports</a>
+                    <a href="#media" class="nav-link">Media</a>
+                    <a href="#team" class="nav-link">Team</a>
+                    <a href="#partners" class="nav-link">Partners</a>
+                    <a href="#support" class="nav-link">Support</a>
+                    <a href="#contact" class="nav-link">Contacts</a>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Moving Elements -->
+    <section class="hero parallax-hero">
+        <div class="parallax-layer parallax-back"></div>
+        <div class="parallax-layer parallax-mid"></div>
+        <div class="parallax-layer parallax-front"></div>
+
+        <!-- Floating Elements -->
+        <div class="hero-floating-elements">
+            <div class="floating-circle floating-circle--1"></div>
+            <div class="floating-circle floating-circle--2"></div>
+            <div class="floating-circle floating-circle--3"></div>
+            <div class="floating-logo">
+                <div class="moving-logo">League of Change</div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">League of Change</h1>
+                <p class="hero-subtitle">An organization that has been bringing together people who want to influence the future of their communities since 2020.</p>
+                <p class="hero-description">We develop local communities, strengthen civic participation, and create projects that change the everyday lives of young people for the better.</p>
+                <div class="hero-actions">
+                    <a href="#support" class="btn btn--primary btn--lg btn--pulse">Join us →</a>
+                    <a href="#projects" class="btn btn--outline btn--lg">Our Projects</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section - Always Visible -->
+    <section class="mission static-mission" id="mission">
+        <div class="container">
+            <div class="mission-content animated-mission">
+                <h2 class="mission-title">Mission</h2>
+                <p class="mission-text">We build a conscious and responsible society through unlocking the potential of young people.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Values Section -->
+    <section class="values" id="about">
+        <div class="container">
+            <h2 class="section-title">Our values</h2>
+                <div class="values-grid">
+                <div class="value-card glassmorphism ripple-card">
+                    <div class="value-icon">
+                        <span class="emoji value-emoji">🛡️</span>
+                    </div>
+                    <h3 class="value-title">Safety</h3>
+                    <p class="value-description">An environment where you feel protected — so you can take action, make mistakes, and grow without fear of judgment or physical consequences.</p>
+                </div>
+                <div class="value-card glassmorphism ripple-card">
+                    <div class="value-icon">
+                        <span class="emoji value-emoji">💎</span>
+                    </div>
+                    <h3 class="value-title">Recognition</h3>
+                    <p class="value-description">A belief that every person holds value and deserves to be seen. Realizing your own worth is what ignites the drive to act and shape the world around you.</p>
+                </div>
+                <div class="value-card glassmorphism ripple-card">
+                    <div class="value-icon">
+                        <span class="emoji value-emoji">🕊️</span>
+                    </div>
+                    <h3 class="value-title">Freedom</h3>
+                    <p class="value-description">Not just the right to choose, but the foundation of true responsibility: only those who are free in their decisions can genuinely take ownership of their outcomes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results" id="results">
+        <div class="results-bg">
+            <div class="particles-container"></div>
+            <div class="container">
+                <h2 class="section-title section-title--light">Our results</h2>
+                <p class="section-subtitle section-subtitle--light">Five years of work for change</p>
+                <div class="results-grid">
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">🚀</span>
+                        </div>
+                        <div class="result-number" data-target="25">0</div>
+                        <div class="result-label">projects</div>
+                        <div class="result-description">Initiatives related to youth participation in decision-making processes, project activities, and recovery.</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">📅</span>
+                        </div>
+                        <div class="result-number" data-target="56">0</div>
+                        <div class="result-label">events</div>
+                        <div class="result-description">Trainings, forums, workshops, discussions, and meetings</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">👥</span>
+                        </div>
+                        <div class="result-number" data-target="700">0</div>
+                        <div class="result-label">participants</div>
+                        <div class="result-description">Young people, activists, entrepreneurs, government officials, and experts</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">🤝</span>
+                        </div>
+                        <div class="result-number" data-target="11">0</div>
+                        <div class="result-label">partnerships</div>
+                        <div class="result-description">Non-governmental organizations, businesses, international institutions, government</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">⭐</span>
+                        </div>
+                        <div class="result-number" data-target="8">0</div>
+                        <div class="result-label">team members</div>
+                        <div class="result-description">A team that works every day to develop the organization</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">🙌</span>
+                        </div>
+                        <div class="result-number" data-target="6">0</div>
+                        <div class="result-label">volunteers</div>
+                        <div class="result-description">People who invest their time and energy in change</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">🏢</span>
+                        </div>
+                        <div class="result-number" data-target="4">0</div>
+                        <div class="result-label">representative offices</div>
+                        <div class="result-description">Our presence in various organizations and initiatives</div>
+                    </div>
+                    <div class="result-card result-item ripple-card tilt-card">
+                        <div class="result-icon">
+                            <span class="emoji result-emoji">🎂</span>
+                        </div>
+                        <div class="result-number" data-target="5">0</div>
+                        <div class="result-label">years of work</div>
+                        <div class="result-description">Experience in implementing initiatives that benefit communities</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Key projects</h2>
+            <div class="projects-grid">
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🛠️</span>
+                    </div>
+                    <div class="project-year">2023</div>
+                    <h3 class="project-title">Working with young people during wartime</h3>
+                    <p class="project-description">In 2023, we brought together active young people, experts, and community representatives at the Forum to find answers to key challenges together.</p>
+                    <div class="project-result">A guidebook entitled "Working with young people in wartime" was created.</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🏛️</span>
+                    </div>
+                    <div class="project-year">2023</div>
+                    <h3 class="project-title">State builder</h3>
+                    <p class="project-description">In November 2023, we held an intensive course for young people who want to understand how the state, business, and the public sector work.</p>
+                    <div class="project-result">Support from the Youth and Sports Department of the Sumy Regional State Administration</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🏗️</span>
+                    </div>
+                    <div class="project-year">2024</div>
+                    <h3 class="project-title">Recovery is not timely</h3>
+                    <p class="project-description">A training course on the role of young people in rebuilding the country as part of the "Youth Plan for the Recovery of Sumy Region" program.</p>
+                    <div class="project-result">Five real proposals for the development of Sumy Region</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🎲</span>
+                    </div>
+                    <div class="project-year">2024</div>
+                    <h3 class="project-title">Step to power</h3>
+                    <p class="project-description">A program to involve youth in decision-making processes with the support of the Ukrainian-Danish Youth House through a series of simulation games.</p>
+                    <div class="project-result">Over 70 participants gained real skills</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">📋</span>
+                    </div>
+                    <div class="project-year">2024</div>
+                    <h3 class="project-title">Youth Plan for the Recovery of Sumy Region</h3>
+                    <p class="project-description">Young people received tools for analyzing, planning, and advocating for change in their communities in war-time.</p>
+                    <div class="project-result">The project is implemented with the support of EU4Youth.</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🌆</span>
+                    </div>
+                    <div class="project-year">2024-2027</div>
+                    <h3 class="project-title">Sumy – a community for young people</h3>
+                    <p class="project-description">We collected 825 questionnaires from young people and developed the program "Sumy – a community for young people."</p>
+                    <div class="project-result">Following the results of the advocacy campaign, the program was approved.</div>
+                </div>
+                <div class="project-card project-hover-enhanced glassmorphism ripple-card">
+                    <div class="project-icon">
+                        <span class="emoji">🤝</span>
+                    </div>
+                    <div class="project-year">2024</div>
+                    <h3 class="project-title">Strengthening Communities in Sumy Region</h3>
+                    <p class="project-description">Together with UNDP Ukraine, we strengthened working groups on public safety and social cohesion.</p>
+                    <div class="project-result">Events for the public were organized.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Annual Reports Section -->
+    <section class="reports" id="reports">
+        <div class="container">
+            <h2 class="section-title">📄 Annual Reports</h2>
+            <div class="reports-grid">
+                <div class="report-card glassmorphism ripple-card">
+                    <div class="report-icon">
+                        <span class="emoji">📊</span>
+                    </div>
+                    <h3 class="report-title">2024 Report</h3>
+                    <p class="report-description">Detailed report on the organization’s activities for 2024</p>
+                    <a href="#" class="btn btn--outline report-link" onclick="alert('The report will be available soon')">Download PDF</a>
+                </div>
+                <div class="report-card glassmorphism ripple-card">
+                    <div class="report-icon">
+                        <span class="emoji">📈</span>
+                    </div>
+                    <h3 class="report-title">2023 Report</h3>
+                    <p class="report-description">Analysis of results and financial performance for 2023</p>
+                    <a href="#" class="btn btn--outline report-link" onclick="alert('The report will be available soon')">Download PDF</a>
+                </div>
+                <div class="report-card glassmorphism ripple-card">
+                    <div class="report-icon">
+                        <span class="emoji">📋</span>
+                    </div>
+                    <h3 class="report-title">2022 Report</h3>
+                    <p class="report-description">Summary of the organization’s work and achievements for 2022</p>
+                    <a href="#" class="btn btn--outline report-link" onclick="alert('The report will be available soon')">Download PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Coverage Section -->
+    <section id="media" class="media section">
+        <div class="container">
+            <h2 class="section-title">Media about us</h2>
+            <div class="media-grid">
+                <a href="https://smr.gov.ua/uk/novini/molod-ta-sport/32615-sumska-molod-pragne-vidnovlyuvati-ta-zminyuvati-gromadu.html" target="_blank" class="media-card ripple-card">
+                    <h3>Sumy City Council</h3>
+                    <p>Sumy youth wants to rebuild and change the community</p>
+                </a>
+                <a href="https://cukr.city/news/2025/molodizhnyy-plan/" target="_blank" class="media-card ripple-card">
+                    <h3>Tsukr</h3>
+                    <p>Youth in Sumy region created recovery projects. Sumy residents proposed changes in historical education</p>
+                </a>
+                <a href="https://www.irf.ua/malenkyj-poshtovh-velyka-zmina/" target="_blank" class="media-card ripple-card">
+                    <h3>IRF</h3>
+                    <p>"A small push - a big change": how the "Impulse" project works and who stands behind it</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+        <div class="container">
+            <h2 class="section-title">Our team</h2>
+            <div class="team-grid">
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczNiPA9BFrUUtIjy_LR3BnXfpEgDKqQa56tXklzih3s7HpEeVF0oy1lN89BRVhXqYeUVHlfJ3QOOYNhQ6_O7wOabqOL0h99NJH8AHkora7fPbQ825-nKdcxnxkU5lAhi8iCSpwTIAFC-9ypMj4uusaa6=w1418-h945-s-no-gm?authuser=1" alt="Maksym Bondarenko">
+                    </div>
+                    <h3 class="member-name">Maksym Bondarenko</h3>
+                    <p class="member-role">Organization Chair</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczMF1Rk2Th67p2JwvpHYcHN-tY6ojnQTbK-m_cE0u6ui3RpUTMz_xtnqPMOonFlrtjF295vTcvsslYwLohjCRIgfWTsXDqUUz0ya4T0nq1u-vbbOB27kb8EYbLZxvAwfV5_Es3tUnP5hJKtJfbp3O1pt=w1418-h945-s-no-gm?authuser=1" alt="Denys Lohvynenko">
+                    </div>
+                    <h3 class="member-name">Denys Lohvynenko</h3>
+                    <p class="member-role">Board Chair</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczNM6bnwumF7RxYLrHUTnx7PpSlgh4f8l3wzbJf0rmJD2sNy7_qFr32gncjyinUF0uv14d3cKn8403WrWw_hiSw2l4yN90DW9krTkPgWDUrqD99U23hSr_qi0YGMfIQP0FonYYoKtgPjPHGx3kWHIEr4=w1418-h945-s-no-gm?authuser=1" alt="Nataliia Avramenko">
+                    </div>
+                    <h3 class="member-name">Nataliia Avramenko</h3>
+                    <p class="member-role">Organization Secretary</p>
+                </div>
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczOXRbTcPnwNqoVPk0Onkch9QrylEf2EbgB-4zmy-3n4FPjaXc5BqPYwu_ACCwEtTojDaekqv3PIi1RjhjuLj3QLvGQrjrZz8x2DPQgoZnTvCGMeV4d8AwifTJBxfp9LLWcI_Zz0YMOSSQGHVBLcX1-Y=w941-h913-s-no-gm?authuser=1" alt="Anzhelina Yeromenko">
+                    </div>
+                    <h3 class="member-name">Anzhelina Yeromenko</h3>
+                    <p class="member-role">Head of External Communications and Media</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczNBV-kBQqlp_xUzHJlryixwGfUV8N8XEbjFVl6WNmQs0XBUqSkaTrTPwNjEAYt-4Y-pSR6xgrXxpexCsJeEboDRSiMILVIeI_uUrxNvIvNqE3H5mhEfWxwSeUfmn6xeoRk9qOiQOAIP6U25bnyFUIp1=w763-h945-s-no-gm?authuser=1" alt="Irina Kuzina">
+                    </div>
+                    <h3 class="member-name">Irina Kuzina</h3>
+                    <p class="member-role">Organization member</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczNB4WGIZKUh8I8ho1MCXTKVrwZOUR060lUU_Nf5uUO38JtaWyPZmW4rv11UDbIHgiVj9OOxSUFQnXIl4Tn6PlNUFtj0qbJIref51hdjnGeN3rF4dbbfZpyIFPUPj93XUcT7pQecrOVVBmbqoW7rJzlW=w630-h945-s-no-gm?authuser=1" alt="Serhii Dubina">
+                    </div>
+                    <h3 class="member-name">Serhii Dubina</h3>
+                    <p class="member-role">Organization member</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczMuCbjCRsqpn3qifngNvvGChk_niRHzEsFAF2u8NfjPd6dCCm9lZgjDrLO3mFocX-LxKdZTmC9r1DNwWspt99d72qL5U4j7poEfIm-gmaur2mABJ4nWM6lUua-oOVwdo46V5lO7plNG7trRyrmKAyh4=w630-h945-s-no-gm?authuser=1" alt="Denys Trypolskyi">
+                    </div>
+                    <h3 class="member-name">Denys Trypolskyi</h3>
+                    <p class="member-role">Organization member</p>
+                </div>
+
+                <div class="team-member--lime-enhanced">
+                    <div class="member-avatar">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczM8LiZgtsw-Refx7S8RyUWHY0ZQLVXDdTrTFclc0RpZ73cRrBNJrgJgJxZDwR3r1P_eha2-_CbTSYTlDXgU9XRyXfTKHoWAAwQXSTMUg3sGfiOVBS3N8t0U7sxkcKS00Oej4hHnhFkLvZHt9Pweznde=w630-h945-s-no-gm?authuser=1" alt="Mykola Nosyk">
+                    </div>
+                    <h3 class="member-name">Mykola Nosyk</h3>
+                    <p class="member-role">Organization member</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Partners Section -->
+    <section id="partners" class="partners section">
+        <div class="container">
+            <h2 class="section-title partners-title">Our partners</h2>
+            <div class="partners-track">
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMoPkZKN_bfLVSmHXC5Q_aACPXbe4rkvtjTK8WwI1UM8ni3rt_sEARj9UThRIuOto5XzVgr3jgb7PF0S57lIjn5LQ9XKq994CQuIMu-G9wzvgNO5mxvrY1IEEGXcINroRFvp4hndZ-DvdekZz-7ESO5=w913-h913-s-no-gm?authuser=1" alt="Partner 1"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPA31h2WB_oFUCqCpGhximHqBgODEmHWCc0AnHKcdOjbr0qQ2HwYQ4zIV6NBEGr9c7X7AapZTAC-3XW3QVNJrMsUkgDgFiqixbgv1tLsstn4O0d4uNRA0j_SxVmiKhGuaS-vF0xwwDpW1m7YqkQ856a=w180-h383-s-no-gm?authuser=1" alt="Partner 2"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPSC-pcSba199vmVOEWBwFwSYYoEdB19xF1QzW8IvlWqhe6vbg4jqYjKpo7qUCtLleAdGIFbHo-bRBNSiZu98Uzs3q9w5FTSBajcxnnBDjho9a4j9rlZ7jx6LDBps_Nh2f6GUNl0s9PA3wmaLFtCMD0=w628-h534-s-no-gm?authuser=1" alt="Partner 3"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczO9SeNfREROrTuuGTH-okvqbM-x6Xc5VIx8TANCCGAhpgYgWpYi0ZvZHQ45AVfTSb3XSrDKKait7geYVllNpe80Ez8QoVDUaeMfZVF-UF6DW4AbO4fWb-jWniv6Iw5XdiDxi9Ds-vnGdjsdyanNU0KQ=w174-h60-s-no-gm?authuser=1" alt="Partner 4"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPVmdgJBNPchsB1dnnU_MzavIbB79Gj98tRADv_nw-R6QhrJmVyhlr-zStPR82T8gqA8D3loksjCUfBLSM_1SMtGt9i5PiPcQvEk7cIXcLIuj5eCP9JsiYTkiloggNgUCfLhPYsZAF3yo0DxrB5_cPW=w237-h250-s-no-gm?authuser=1" alt="Partner 5"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczO48PV1Rxw_oBRyMDnnaSvmRHTaLs6dxcjCHGE9byJRYvTtz_UAD1RK48UoF0RHyNkb2nM8JrCSb4PFVyhpdSKT80tIvqrd6hjw6W4MGX2Tzh67i0hAYUBEXuCiE-8VIGUawrWWtHDgFeFN8rHxZf_4=w443-h416-s-no-gm?authuser=1" alt="Partner 6"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczOpY-oUldVWnu8iLmOHtk0eNk4YY2Bq-cj58U4p30iRt_xDzD96SQvK-i8tDcPXNLnBASl4JzXDb6ACQJ82eFoPBs5EPwk6-oyXsxw7g36sk4TTVjtYKRYkzxMnbtnLjNaLGo3GgKRX853UgmtqGec=w1136-h381-s-no-gm?authuser=1" alt="Partner 7"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczM1Zz1jeR34uXrc6zXAaM5GQADxhsGW41rj7yaeZ3XG_f_ItacTQbcMqWhTqzc0VQGkV2qODVGAuOyDDaD573Sw9Buh8YdvwAhGTxgrxzjqVk7qIwsfW_F4tClndkuJy-Q22nkNiwuNQItYAvgvz_k=w809-h478-s-no-gm?authuser=1" alt="Partner 8"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczOxl_gOOcAGFpA-29-jPlewt-8IGJ8cGCQ4AsItabg_7zw06HtM1VzAqMXe2TdOak8zS2YBil2B-MJCiZBkAjpX2OxQ1pMCmS48xUL6Y2bROOsZdHPuComJAVBn4pS0sJHYOSBqVVding64mfhBBvHH=w567-h344-s-no-gm?authuser=1" alt="Partner 9"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczNyEUn_JjAAhiAxrj1TjyNXdI3_Z8MXYb0EVD6hYsnv3PsbPLNTgEMplkS0Wrojcm_nSYUFhxHQzd_AwHx1jRfT-Bz_BvEpZEqD8gjRM2so6tq7w8wH0PW-I5UpbGqQtsQOaMWN3PSaBB7TaJyR1v0n=w441-h266-s-no-gm?authuser=1" alt="Partner 10"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMZDAXBh8CBoy6AecPKYiPDSto5eFBQfIjj-gU1vtMtFPWsUNEJMo0hlgpdeyzXb9NhBAtKM4fI0f7FCkt02Xi0CQYTlMkBbQK82Wn4dl0B4afQ1zKJP9e92rKuGwXJoaSQjLV-u1kIsXVzcMH12eLc=w501-h313-s-no-gm?authuser=1" alt="Partner 11"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMhEmpFGrQ-2ujbyCQyDIvfgaFqmxa9vkiisdSJg-lX9yDkXsOIyRAoGPhShwI2P4Pn44I52MbIXdpHAeUp9fIkye17V8bJ9CKLYUr6vPAfcM8bQbwyCPMFcvGubf_sgj-AvxCn1KYJ2sg16RBxNK-S=w546-h218-s-no-gm?authuser=1" alt="Partner 12"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMoPkZKN_bfLVSmHXC5Q_aACPXbe4rkvtjTK8WwI1UM8ni3rt_sEARj9UThRIuOto5XzVgr3jgb7PF0S57lIjn5LQ9XKq994CQuIMu-G9wzvgNO5mxvrY1IEEGXcINroRFvp4hndZ-DvdekZz-7ESO5=w913-h913-s-no-gm?authuser=1" alt="Partner 1"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPA31h2WB_oFUCqCpGhximHqBgODEmHWCc0AnHKcdOjbr0qQ2HwYQ4zIV6NBEGr9c7X7AapZTAC-3XW3QVNJrMsUkgDgFiqixbgv1tLsstn4O0d4uNRA0j_SxVmiKhGuaS-vF0xwwDpW1m7YqkQ856a=w180-h383-s-no-gm?authuser=1" alt="Partner 2"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPSC-pcSba199vmVOEWBwFwSYYoEdB19xF1QzW8IvlWqhe6vbg4jqYjKpo7qUCtLleAdGIFbHo-bRBNSiZu98Uzs3q9w5FTSBajcxnnBDjho9a4j9rlZ7jx6LDBps_Nh2f6GUNl0s9PA3wmaLFtCMD0=w628-h534-s-no-gm?authuser=1" alt="Partner 3"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczO9SeNfREROrTuuGTH-okvqbM-x6Xc5VIx8TANCCGAhpgYgWpYi0ZvZHQ45AVfTSb3XSrDKKait7geYVllNpe80Ez8QoVDUaeMfZVF-UF6DW4AbO4fWb-jWniv6Iw5XdiDxi9Ds-vnGdjsdyanNU0KQ=w174-h60-s-no-gm?authuser=1" alt="Partner 4"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczPVmdgJBNPchsB1dnnU_MzavIbB79Gj98tRADv_nw-R6QhrJmVyhlr-zStPR82T8gqA8D3loksjCUfBLSM_1SMtGt9i5PiPcQvEk7cIXcLIuj5eCP9JsiYTkiloggNgUCfLhPYsZAF3yo0DxrB5_cPW=w237-h250-s-no-gm?authuser=1" alt="Partner 5"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczO48PV1Rxw_oBRyMDnnaSvmRHTaLs6dxcjCHGE9byJRYvTtz_UAD1RK48UoF0RHyNkb2nM8JrCSb4PFVyhpdSKT80tIvqrd6hjw6W4MGX2Tzh67i0hAYUBEXuCiE-8VIGUawrWWtHDgFeFN8rHxZf_4=w443-h416-s-no-gm?authuser=1" alt="Partner 6"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczOpY-oUldVWnu8iLmOHtk0eNk4YY2Bq-cj58U4p30iRt_xDzD96SQvK-i8tDcPXNLnBASl4JzXDb6ACQJ82eFoPBs5EPwk6-oyXsxw7g36sk4TTVjtYKRYkzxMnbtnLjNaLGo3GgKRX853UgmtqGec=w1136-h381-s-no-gm?authuser=1" alt="Partner 7"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczM1Zz1jeR34uXrc6zXAaM5GQADxhsGW41rj7yaeZ3XG_f_ItacTQbcMqWhTqzc0VQGkV2qODVGAuOyDDaD573Sw9Buh8YdvwAhGTxgrxzjqVk7qIwsfW_F4tClndkuJy-Q22nkNiwuNQItYAvgvz_k=w809-h478-s-no-gm?authuser=1" alt="Partner 8"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczOxl_gOOcAGFpA-29-jPlewt-8IGJ8cGCQ4AsItabg_7zw06HtM1VzAqMXe2TdOak8zS2YBil2B-MJCiZBkAjpX2OxQ1pMCmS48xUL6Y2bROOsZdHPuComJAVBn4pS0sJHYOSBqVVding64mfhBBvHH=w567-h344-s-no-gm?authuser=1" alt="Partner 9"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczNyEUn_JjAAhiAxrj1TjyNXdI3_Z8MXYb0EVD6hYsnv3PsbPLNTgEMplkS0Wrojcm_nSYUFhxHQzd_AwHx1jRfT-Bz_BvEpZEqD8gjRM2so6tq7w8wH0PW-I5UpbGqQtsQOaMWN3PSaBB7TaJyR1v0n=w441-h266-s-no-gm?authuser=1" alt="Partner 10"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMZDAXBh8CBoy6AecPKYiPDSto5eFBQfIjj-gU1vtMtFPWsUNEJMo0hlgpdeyzXb9NhBAtKM4fI0f7FCkt02Xi0CQYTlMkBbQK82Wn4dl0B4afQ1zKJP9e92rKuGwXJoaSQjLV-u1kIsXVzcMH12eLc=w501-h313-s-no-gm?authuser=1" alt="Partner 11"></div>
+                <div class="partner-item"><img src="https://lh3.googleusercontent.com/pw/AP1GczMhEmpFGrQ-2ujbyCQyDIvfgaFqmxa9vkiisdSJg-lX9yDkXsOIyRAoGPhShwI2P4Pn44I52MbIXdpHAeUp9fIkye17V8bJ9CKLYUr6vPAfcM8bQbwyCPMFcvGubf_sgj-AvxCn1KYJ2sg16RBxNK-S=w546-h218-s-no-gm?authuser=1" alt="Partner 12"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Support Section -->
+    <section class="support" id="support">
+        <div class="container">
+            <h2 class="section-title">How to support?</h2>
+            <div class="support-grid">
+                <div class="support-card support-hover-enhanced glassmorphism ripple-card" data-support-type="volunteer">
+                    <div class="support-icon">
+                        <span class="emoji">🙋‍♀️</span>
+                    </div>
+                    <h3 class="support-title">💪 Join the change</h3>
+                    <p class="support-subtitle">Become part of a community that is making a difference in the Sumy region</p>
+                    <p class="support-description">Join our projects, help organize events, and develop communities</p>
+                    <ul class="support-benefits">
+                        <li>Participation in interesting projects</li>
+                        <li>Skill development</li>
+                        <li>New acquaintances</li>
+                        <li>Experience in community work</li>
+                    </ul>
+                    <a href="https://forms.gle/2qUZ3qeWJUA7jqC96" class="btn btn--primary btn--pulse support-btn">
+                        <span class="btn-loading hidden">
+                            <svg width="20" height="20" viewBox="0 0 50 50" class="spinner">
+                                <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dashoffset="125.664" stroke-dasharray="157.08" />
+                            </svg>
+                        </span>
+                        <span class="btn-text">✉️ Write to us</span>
+                    </a>
+                </div>
+                <div class="support-card support-hover-enhanced glassmorphism ripple-card" data-support-type="partnership">
+                    <div class="support-icon">
+                        <span class="emoji">🤝</span>
+                    </div>
+                    <h3 class="support-title">🤝 Partnership</h3>
+                    <p class="support-subtitle">Collaborate with us as an organization, business, or expert to scale change</p>
+                    <p class="support-description">Create projects together and achieve greater results for young people and communities</p>
+                    <ul class="support-benefits">
+                        <li>Exchange of experience</li>
+                        <li>Network of contacts</li>
+                        <li>Social impact</li>
+                        <li>Various types of cooperation</li>
+                    </ul>
+                    <a href="mailto:go.ligazmin@gmail.com" class="btn btn--primary btn--pulse support-btn">
+                        <span class="btn-loading hidden">
+                            <svg width="20" height="20" viewBox="0 0 50 50" class="spinner">
+                                <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dashoffset="125.664" stroke-dasharray="157.08" />
+                            </svg>
+                        </span>
+                        <span class="btn-text">💬 Discuss</span>
+                    </a>
+                </div>
+                <div class="support-card support-hover-enhanced glassmorphism ripple-card" data-support-type="financial">
+                    <div class="support-icon">
+                        <span class="emoji">💰</span>
+                    </div>
+                    <h3 class="support-title">💳 Financial support</h3>
+                    <p class="support-subtitle">Your funds help us implement more projects and reach more participants</p>
+                    <p class="support-description">Your funds help us implement more projects and reach more participants</p>
+                    <ul class="support-benefits">
+                        <li>Transparency of use</li>
+                        <li>Results reports</li>
+                        <li>Opportunity for targeted support</li>
+                        <li>Various changes in communities</li>
+                    </ul>
+                    <a href="mailto:go.ligazmin@gmail.com" class="btn btn--primary btn--pulse support-btn">
+                        <span class="btn-loading hidden">
+                            <svg width="20" height="20" viewBox="0 0 50 50" class="spinner">
+                                <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dashoffset="125.664" stroke-dasharray="157.08" />
+                            </svg>
+                        </span>
+                        <span class="btn-text">💚 Support</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column footer-column--info">
+                    <div class="footer-logo">
+                        <span class="logo-text footer-org-name">League of Change</span>
+                    </div>
+                    <div class="footer-org-info">
+                        <h4 class="org-full-name footer-org-legal">NGO "League of Change"</h4>
+                        <div class="org-details">
+                            <p class="footer-edrpou">
+                                <strong>EDRPOU:</strong>
+                                <span class="footer-edrpou-text">43663887</span>
+                            </p>
+                            <p class="footer-address">
+                                <strong class="footer-address-label">Address:</strong>
+                                <span class="footer-address-text">
+                                    40002, Ukraine, Sumy region, Sumy,
+                                    Sirozhupannoi Dyvizii St., building 12/2
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        A non-governmental organization founded in 2020 by a group of initiative-minded young people.
+                        We work on developing communities in the Sumy region.
+                    </p>
+                </div>
+
+                <div class="footer-column footer-column--nav">
+                    <h4 class="footer-title footer-nav-title">Navigation</h4>
+                    <div class="footer-links">
+                        <a href="#about" class="footer-link">About us</a>
+                        <a href="#results" class="footer-link">Results</a>
+                        <a href="#projects" class="footer-link">Projects</a>
+                        <a href="#reports" class="footer-link">Reports</a>
+                        <a href="#media" class="footer-link">Media</a>
+                        <a href="#team" class="footer-link">Team</a>
+                        <a href="#partners" class="footer-link">Partners</a>
+                        <a href="#support" class="footer-link">Support</a>
+                        <a href="#contact" class="footer-link">Contacts</a>
+                    </div>
+                </div>
+
+                <div class="footer-column footer-column--contacts">
+                    <h4 class="footer-title footer-contacts-title">Contacts</h4>
+                    <div class="footer-contacts">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <a href="mailto:go.ligazmin@gmail.com" class="contact-link">go.ligazmin@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <a href="tel:+380666107548" class="contact-link">+38 (066) 610-75-48</a>
+                        </div>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/league.of.changes" target="_blank" class="social-link" aria-label="Facebook">
+                        </a>
+                        <a href="https://www.instagram.com/league.of.changes/" target="_blank" class="social-link" aria-label="Instagram">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="project-disclaimer">
+                    <p class="disclaimer-text">
+                        The website was developed within the framework of the 'Impulse' Project, implemented by the International Renaissance Foundation and the East Europe Foundation with funding from Norway (Norad) and Sweden (Sida). The content does not necessarily reflect the position of the International Renaissance Foundation, East Europe Foundation, Government of Norway and Government of Sweden.
+                    </p>
+                </div>
+
+                <p class="footer-copy">© 2025 NGO "League of Change". All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="./script.js"></script>
+</body>
+</html>

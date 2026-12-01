@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новини — Ліга змін</title>
+    <meta name="description" content="Новини та матеріали Громадської організації «Ліга змін»">
+    <meta name="referrer" content="no-referrer">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/pw/AP1GczNCdzN_euF83_qtjtAJOZNARAUXX42v7X5Gqz4SiIEoUgbuVplvFQFgFrdgwkxq_Znu3UDrIu0VLB67nTY5yXyAqYDY-0KBte6apLDtparzuPpZH6V1kdNRAaFWfNzyKeVAVpxJfs9OzItIrSFgtknL=w624-h652-s-no-gm?authuser=1">
+    <style>
+        .news-page { padding-top: 100px; padding-bottom: 80px; background: #f8f7fc; min-height: 100vh; }
+        .news-page-header { margin-bottom: 48px; }
+        .news-page-header h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; color: #1a1a2e; margin-bottom: 12px; }
+        .news-page-header p { font-size: 1.1rem; color: #666; }
+        .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px; }
+        .news-card { background: #fff; border-radius: 20px; overflow: hidden; border: 1px solid rgba(105,21,195,0.08); box-shadow: 0 4px 20px rgba(105,21,195,0.06); text-decoration: none; display: flex; flex-direction: column; transition: transform 0.25s, box-shadow 0.25s; }
+        .news-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(105,21,195,0.12); }
+        .news-card-img { width: 100%; height: 275px; object-fit: cover; display: block; }
+        .news-card-img-placeholder { width: 100%; height: 275px; background: linear-gradient(135deg,#ede8f7,#bca0dc33); display: flex; align-items: center; justify-content: center; }
+        .news-card-body { padding: 24px; flex: 1; display: flex; flex-direction: column; }
+        .news-card-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+        .news-card-cat { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; background: linear-gradient(135deg,#562797,#9B4DCA); padding: 3px 12px; border-radius: 20px; }
+        .news-card-date { font-size: 0.8rem; color: #aaa; }
+        .news-card-title { font-size: 1.1rem; font-weight: 700; color: #1a1a2e; line-height: 1.4; margin-bottom: 10px; }
+        .news-card-lead { font-size: 0.9rem; color: #666; line-height: 1.65; flex: 1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+        .news-card-footer { padding: 16px 24px; border-top: 1px solid rgba(105,21,195,0.07); font-size: 0.85rem; font-weight: 700; color: #562797; }
+        @media (max-width: 600px) { .news-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <div class="custom-cursor"></div>
+
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="https://lh3.googleusercontent.com/pw/AP1GczNG9JJAtjeioZ8vLbUIWo9zo6OaYbaUqy2ZLL0UcCcOUyak7zHyXCZoG4Ji5xS2P8ZuiIETEBWF2V1VC7CipghxVIrPvO133kp0J-Mz0gGQB_Hg9kLZquQnNN5bOo9VnvApxtLEyRpZNDfEGeSOge8_=w1560-h359-s-no-gm?authuser=1" alt="Ліга змін" class="logo-navbar">
+                    </a>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html#about" class="nav-link">Про нас</a>
+                    <a href="news.html" class="nav-link active" data-key="news">Новини</a>
+                    <a href="index.html#results" class="nav-link">Результати</a>
+                    <a href="index.html#projects" class="nav-link">Проєкти</a>
+                    <a href="index.html#reports" class="nav-link">Звітність</a>
+                    <a href="index.html#media" class="nav-link">Медіа</a>
+                    <a href="index.html#team" class="nav-link">Команда</a>
+                    <a href="index.html#partners" class="nav-link">Партнери</a>
+                    <a href="index.html#support" class="nav-link">Підтримка</a>
+                    <a href="index.html#contact" class="nav-link">Контакти</a>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Відкрити меню"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="news-page">
+        <div class="container">
+            <div class="news-page-header">
+                <h1 id="news-list-title">Новини</h1>
+                <p id="news-list-subtitle">Останні матеріали про діяльність Ліги змін</p>
+            </div>
+            <div class="news-grid">
+
+                <a href="news-ligazmin.html" class="news-card">
+                    <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczM734zK_tTe2kiPXdloBW9_wyaih7FJTIeNOCJWZIJQKH54hEjEQuDbKO4yGzvhdsfRHrDPOYzF2BK6p436JRv8hXmeoTDjvNB9mrtyWY_8-7EAfyBlip69MliXZgajW8KHNHpGZ62I5SAsrlWsaoOJ=w1369-h913-s-no-gm?authuser=1" alt="Ліга змін" class="news-card-img">
+                    <div class="news-card-body">
+                        <div class="news-card-meta">
+                            <span class="news-card-cat" id="card1-cat">Про організацію</span>
+                            <span class="news-card-date" id="card1-date">Червень 2026</span>
+                        </div>
+                        <div class="news-card-title" id="card1-title">Ліга змін — спільнота, до якої хочеться повертатися</div>
+                        <div class="news-card-lead" id="card1-lead">Шість років тому семеро молодих людей зібралися в кімнаті Суспільне.Суми і намалювали логотип нашвидкуруч. Сьогодні Ліга змін — це організація з 17 представників.</div>
+                    </div>
+                    <div class="news-card-footer" id="card1-link">Читати далі →</div>
+                </a>
+
+                <a href="news-koma.html" class="news-card">
+                    <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczNbt8ronPHvPcdHYsBZqd3enlcUiTsigVGodQKPenqOAyDZd75PpFe5xoIPuxiVcLzfj4Ew8hZ2uY9j2Pu6BRwrJv5vlK7zaoKLBKqI48RfaISJtUu1KjZpxXPEJ_YY-URhmVdWP2-8B--_OzKLFqDz=w730-h913-s-no-gm?authuser=1" alt="Місце, де розмови не закінчуються" class="news-card-img" loading="lazy">
+                    <div class="news-card-body">
+                        <div class="news-card-meta">
+                            <span class="news-card-cat" id="card2-cat">Проєкти</span>
+                            <span class="news-card-date" id="card2-date">Липень 2026</span>
+                        </div>
+                        <div class="news-card-title" id="card2-title">Місце, де розмови не закінчуються</div>
+                        <div class="news-card-lead" id="card2-lead">Руслан сидів серед людей та мовчав. Його подруга фактично притягнула його на цю зустріч. Кілька місяців потому він поділився: «Я вдячний цьому клубу, бо раніше я боявся говорити, а зараз зміг розкритися».</div>
+                    </div>
+                    <div class="news-card-footer" id="card2-link">Читати далі →</div>
+                </a>
+
+                <a href="spromozhni-razom-2026.html" class="news-card">
+                    <img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/pw/AP1GczM6MyWemisJipPWotfdGhO7XcNwy56e-BFWUl7TaN8MIasyYOcjaUYkE-Ha39yp5yXJH2dzPAfZ7pBk88IdagQL1UA61iRdKR1j07Xjsvbxiley8YuEtRa-MJXR462zC5JpnoQWrDBtZi5DEiP5eK7G=w1470-h828-s-no-gm?authuser=1" alt="Команда ГО: хто потрібен, де шукати і як не втратити в перший місяць" class="news-card-img" loading="lazy">
+                    <div class="news-card-body">
+                        <div class="news-card-meta">
+                            <span class="news-card-cat" id="card3-cat">Проєкти</span>
+                            <span class="news-card-date" id="card3-date">Серпень 2026</span>
+                        </div>
+                        <div class="news-card-title" id="card3-title">Команда ГО: хто потрібен, де шукати і як не втратити в перший місяць</div>
+                        <div class="news-card-lead" id="card3-lead">72% організацій в Україні заявляють про нестачу кадрів. 8–9 серпня в Полтаві ГО «Ліга змін» провела тренінг «Спроможні разом» для 25 представників 11 молодіжних організацій Сумщини.</div>
+                    </div>
+                    <div class="news-card-footer" id="card3-link">Читати далі →</div>
+                </a>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column footer-column--info">
+                    <div class="footer-logo"><span class="logo-text footer-org-name">Ліга змін</span></div>
+                    <div class="footer-org-info">
+                        <h4 class="org-full-name footer-org-legal">ГРОМАДСЬКА ОРГАНІЗАЦІЯ «ЛІГА ЗМІН»</h4>
+                        <div class="org-details">
+                            <p class="footer-edrpou"><strong>ЄДРПОУ:</strong> <span class="footer-edrpou-text">43663887</span></p>
+                            <p class="footer-address"><strong class="footer-address-label">Адреса:</strong> <span class="footer-address-text">40002, Україна, Сумська обл., місто Суми, вулиця Сірожупанної Дивізії, будинок 12/2</span></p>
+                        </div>
+                    </div>
+                    <p class="footer-description">Громадська організація, заснована в 2020 році групою ініціативної молоді. Ми працюємо над розвитком спільнот громадян Сумської області.</p>
+                </div>
+                <div class="footer-column footer-column--nav">
+                    <h4 class="footer-title footer-nav-title">Навігація</h4>
+                    <div class="footer-links">
+                        <a href="index.html#about" class="footer-link">Про нас</a>
+                        <a href="index.html#results" class="footer-link">Результати</a>
+                        <a href="index.html#projects" class="footer-link">Проєкти</a>
+                        <a href="index.html#reports" class="footer-link">Звітність</a>
+                        <a href="index.html#media" class="footer-link">Медіа</a>
+                        <a href="index.html#team" class="footer-link">Команда</a>
+                        <a href="index.html#partners" class="footer-link">Партнери</a>
+                        <a href="index.html#support" class="footer-link">Підтримка</a>
+                        <a href="index.html#contact" class="footer-link">Контакти</a>
+                    </div>
+                </div>
+                <div class="footer-column footer-column--contacts">
+                    <h4 class="footer-title footer-contacts-title">Контакти</h4>
+                    <div class="footer-contacts">
+                        <div class="contact-item"><span class="contact-icon">📧</span><a href="mailto:contact@ligazmin.org.ua" class="contact-link">contact@ligazmin.org.ua</a></div>
+                        <div class="contact-item"><span class="contact-icon">📞</span><a href="tel:+380666107548" class="contact-link">+38 (066) 610-75-48</a></div>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/league.of.changes" target="_blank" class="social-link" aria-label="Facebook"></a>
+                        <a href="https://www.instagram.com/league.of.changes/" target="_blank" class="social-link" aria-label="Instagram"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="project-disclaimer">
+                    <p class="disclaimer-text">Сайт розроблений у межах Проєкту «Імпульс», що реалізовується Міжнародним фондом «Відродження» та Фондом Східна Європа за фінансування Норвегії (Norad) та Швеції (Sida). Зміст матеріалу не обов'язково відображає позицію Міжнародного фонду «Відродження», Фонду Східна Європа, Уряду Норвегії та Уряду Швеції.</p>
+                </div>
+                <p class="footer-copy">© 2025 Громадська організація «Ліга змін». Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script>
+        const newsListTr = {
+            uk: {
+                title: 'Новини', subtitle: 'Останні матеріали про діяльність Ліги змін',
+                card1: { cat: 'Про організацію', date: 'Червень 2026', title: 'Ліга змін — спільнота, до якої хочеться повертатися', lead: 'Шість років тому семеро молодих людей зібралися в кімнаті Суспільне.Суми і намалювали логотип нашвидкуруч. Сьогодні Ліга змін — це організація з 17 представників.', link: 'Читати далі →' },
+                card2: { cat: 'Проєкти', date: 'Липень 2026', title: 'Місце, де розмови не закінчуються', lead: 'Руслан сидів серед людей та мовчав. Кілька місяців потому він поділився: «Я вдячний цьому клубу, бо раніше я боявся говорити, а зараз зміг розкритися».', link: 'Читати далі →' },
+                card3: { cat: 'Проєкти', date: 'Серпень 2026', title: 'Команда ГО: хто потрібен, де шукати і як не втратити в перший місяць', lead: '72% організацій в Україні заявляють про нестачу кадрів. 8–9 серпня в Полтаві ГО «Ліга змін» провела тренінг «Спроможні разом» для 25 представників 11 молодіжних організацій Сумщини.', link: 'Читати далі →' }
+            },
+            en: {
+                title: 'News', subtitle: 'Latest materials about the League of Changes',
+                card1: { cat: 'About the Organization', date: 'June 2026', title: 'League of Changes — a community you want to return to', lead: 'Six years ago, seven young people gathered in a room at Suspilne.Sumy and sketched a logo in a hurry. Today, League of Changes is an organization of 17 people.', link: 'Read more →' },
+                card2: { cat: 'Projects', date: 'July 2026', title: 'A place where conversations never end', lead: 'Ruslan sat among people and said nothing. A few months later he shared: "I\'m grateful to this club — I used to be afraid to speak, and now I\'ve opened up."', link: 'Read more →' },
+                card3: { cat: 'Projects', date: 'August 2026', title: 'NGO Team: who you need, where to find them, and how not to lose them in the first month', lead: '72% of organizations in Ukraine report a shortage of staff. On August 8–9 in Poltava, the League of Changes held the "Capable Together" training for 25 representatives of 11 youth organizations from Sumy region.', link: 'Read more →' }
+            }
+        };
+        document.querySelectorAll('.lang-btn[data-lang]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const lang = btn.dataset.lang || 'uk';
+                const t = newsListTr[lang];
+                if (!t) return;
+                const el = id => document.getElementById(id);
+                if (el('news-list-title'))    el('news-list-title').textContent    = t.title;
+                if (el('news-list-subtitle')) el('news-list-subtitle').textContent = t.subtitle;
+                ['card1','card2','card3'].forEach(c => {
+                    ['cat','date','title','lead','link'].forEach(f => {
+                        if (el(`${c}-${f}`)) el(`${c}-${f}`).textContent = t[c][f];
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
